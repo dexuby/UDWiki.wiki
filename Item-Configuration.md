@@ -1,5 +1,2 @@
-`
-type: <Material>
-
-Example example example
-`
+> type: <Material>
+> Test
