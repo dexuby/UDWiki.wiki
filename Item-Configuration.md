@@ -43,8 +43,9 @@ A list of enchantments that should be applied to the item. The name is separated
 A list of potion effects that should be applied to the item. The name, duration and amplifier are separated from each other by a double point. You can find a list of available potion effects for the latest version here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html
 > display-name
 
-The display name that should be applied to the item.
+The display name that should be applied to the item. Available color codes are listed below.
 > lore
 
-A list of lore lines that should be applied to the item.
-![Color Codes](https://www.spigotmc.org/attachments/example2-png.188806/)
+A list of lore lines that should be applied to the item. Available color codes are listed below.
+
+![](https://www.spigotmc.org/attachments/example2-png.188806/)
