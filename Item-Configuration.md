@@ -2,4 +2,5 @@
     amount: <Amount>
 
 > type
+
 Example
