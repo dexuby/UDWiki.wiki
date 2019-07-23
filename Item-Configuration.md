@@ -1,7 +1,9 @@
-# Sample Code
-# Sample Code
-# Sample Code
+`if (foundMaterial.isPresent()) {`
+            `Material type = foundMaterial.get();`
+            `ItemBuilder itemBuilder = new ItemBuilder(type);`
+            `ItemStack itemStack = itemBuilder.build();`
 
-# Test
-# 123
-# Test
+            `if (configuration.isSet(basePath + "amount"))`
+                `itemBuilder.amount(configuration.getInt(basePath + "amount"));`
+
+Hello
