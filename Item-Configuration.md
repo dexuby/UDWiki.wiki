@@ -1,4 +1,5 @@
-    THis
-    Exa
+    type: <Material>
+    amount: <Amount>
 
-Hello
+### type
+Example
