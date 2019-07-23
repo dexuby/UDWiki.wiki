@@ -8,4 +8,4 @@
 Used to enable/disable saving when the plugin gets disabled. (Enabled by default)
 > npc-dealers
 
-Key based NPC ID list to bind the sell/buy GUI to a NPC based on the type you want.
+Key based NPC ID list bound to the sell or buy GUI based on your type selection.
