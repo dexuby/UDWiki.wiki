@@ -1,19 +1,19 @@
     type: <Material>
-    amount: <Amount>
-    durability: <Durability>
-    unbreakable: <True/False>
-    flags:
+    amount: <Amount> (Optional)
+    durability: <Durability> (Optional)
+    unbreakable: <True/False> (Optional)
+    flags: (Optional)
     - '<Item Flag>'
     - ...
-    skull-texture: <Encoded Skin Texture>
-    enchantments:
+    skull-texture: <Encoded Skin Texture> (Optional)
+    enchantments: (Optional)
     - '<Name>:<Level>'
     - ...
-    potion-effects:
+    potion-effects: (Optional)
     - '<Name>:<Duration>:<Amplifier>'
     - ...
-    display-name: '<Display Name>'
-    lore:
+    display-name: '<Display Name>' (Optional)
+    lore: (Optional)
     - '<Lore Line>'
     - ...
 
