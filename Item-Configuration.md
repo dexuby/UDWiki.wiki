@@ -1,5 +1,5 @@
     type: <Material>
     amount: <Amount>
 
-### type
+> type
 Example
