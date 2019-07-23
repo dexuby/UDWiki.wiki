@@ -22,7 +22,7 @@
 The type is the material of the item, you can find a list of available materials for the latest version here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
 > amount
 
-Self explaining.
+The stack size that should be applied to the item.
 > durability
 
 The durability for a damagable item as a number.
