@@ -18,12 +18,15 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
           permission: <Permission>
           override-drops: <True/False> (Optional) (Default: False)
           override-exp: <True/False> (Optional) (Default: False)
-          blocks:
+          blocks: (Only if BLOCK)
             '1':
               type: '<Material>'
               data:
               - '<Block Data Segment>'
               - ...
+          entity-types: (Only if MOB)
+          - '<Entity Type>'
+          - ...
           drops:
             '1':
               item:
