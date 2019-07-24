@@ -52,3 +52,28 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
               min-amount: <Minimum Amount> (Optional) (Default: 1)
               max-amount: <Maximum Amount> (Optional) (Default: 1)
               drop-chance: <Drop Chance> (Optional) (Default: 100.0)
+    fertilizers: (Optional)
+      '<Fertilizer Id>':
+        item:
+          type: '<Material>'
+          amount: <Amount> (Optional)
+          durability: <Durability> (Optional)
+          unbreakable: <True/False> (Optional)
+          flags: (Optional)
+          - '<Item Flag>'
+          - ...
+          skull-texture: <Encoded Skin Texture> (Optional)
+          enchantments: (Optional)
+          - '<Name>:<Level>'
+          - ...
+          potion-effects: (Optional)
+          - '<Name>:<Duration>:<Amplifier>'
+          - ...
+          display-name: '<Display Name>' (Optional)
+          lore: (Optional)
+          - '<Lore Line>'
+          - ...
+      grow-amount: <Bonus Grow Time> (In Seconds)
+      drug-ids:
+      - '<Drug Id>'
+      - ...
