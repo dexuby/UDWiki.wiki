@@ -22,7 +22,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
           blocks: (Only if BLOCK)
             '1':
               type: '<Material>'
-              data:
+              data: (Optional)
               - '<Block Data Segment>'
               - ...
           entity-types: (Only if MOB)
@@ -351,3 +351,83 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
         enabled: <True/False> (Optional) (Default: False)
         requires-seed: <True/False> (Optional) (Default: False)
       random-grow-chance: <Grow Chance> (Optional)
+      stages:
+        '1':
+          order-id: <Order Id> (Example: 0)
+          grown: <True/False> (Optional) (Default: False)
+          grow-delay: <Delay> (Optional) (Default: 0) (In Seconds)
+          blocks:
+            '1':
+              block-data:
+                type: '<Material>'
+                data: (Optional)
+                - '<Block Data Segment>'
+                - ...
+              skull-texture: '<Encoded Skin Texture>' (Optional)
+              random-rotation: <True/False> (Optional) (Default: False)
+              apply-physics: <True/False> (Optional) (Default: False)
+              offset:
+                x: <Offset>
+                y: <Offset>
+                z: <Offset>
+          drops:
+            '1':
+              item:
+                type: '<Material>'
+                amount: <Amount> (Optional)
+                durability: <Durability> (Optional)
+                unbreakable: <True/False> (Optional)
+                flags: (Optional)
+                - '<Item Flag>'
+                - ...
+                skull-texture: <Encoded Skin Texture> (Optional)
+                enchantments: (Optional)
+                - '<Name>:<Level>'
+                - ...
+                potion-effects: (Optional)
+                - '<Name>:<Duration>:<Amplifier>'
+                - ...
+                display-name: '<Display Name>' (Optional)
+                lore: (Optional)
+                - '<Lore Line>'
+                - ...
+              min-amount: <Minimum Amount> (Optional) (Default: 1)
+              max-amount: <Maximum Amount> (Optional) (Default: 1)
+              drop-chance: <Drop Chance> (Optional) (Default: 100.0)
+      water-required: <True/False> (Optional) (Default: False)
+      lava-required: <True/False> (Optional) (Default: False)
+      biome-whitelist: (Optional)
+      - '<Biome Name>'
+      - ...
+      required-world-time: 'DAY/NIGHT' (Optional)
+      plant-block-whitelist: (Optional)
+        '1':
+          type: '<Material>'
+          data: (Optional)
+          - '<Block Data Segment>'
+          - ...
+      plant-grow-whitelist: (Optional)
+        '1':
+          type: '<Material>'
+          data: (Optional)
+          - '<Block Data Segment>'
+          - ...
+      seed-item:
+        type: '<Material>'
+        amount: <Amount> (Optional)
+        durability: <Durability> (Optional)
+        unbreakable: <True/False> (Optional)
+        flags: (Optional)
+        - '<Item Flag>'
+        - ...
+        skull-texture: <Encoded Skin Texture> (Optional)
+        enchantments: (Optional)
+        - '<Name>:<Level>'
+        - ...
+        potion-effects: (Optional)
+        - '<Name>:<Duration>:<Amplifier>'
+        - ...
+        display-name: '<Display Name>' (Optional)
+        lore: (Optional)
+        - '<Lore Line>'
+        - ...
