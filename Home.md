@@ -1,1 +1,50 @@
-t
+# Ultimate Drugs wiki
+
+Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
+
+    block-shutdown-save: <True/False> (Optional) (Default: False)
+    npc-dealers: (Optional)
+      '<NPC ID>':
+        type: <SELL/BUY>
+    vanilla: (Optional)
+      auto-replant:
+        enabled: <True/False> (Optional) (Default: False)
+        blacklist: (Optional)
+        - '<Material>'
+        - ...
+      drops:
+        '1':
+          type: <BLOCK/MOB>
+          permission: <Permission>
+          override-drops: <True/False> (Optional) (Default: False)
+          override-exp: <True/False> (Optional) (Default: False)
+          blocks:
+            '1':
+              type: '<Material>'
+              data:
+              - '<Block Data Segment>'
+              - ...
+          drops:
+            '1':
+              item:
+                type: '<Material>'
+                amount: <Amount> (Optional)
+                durability: <Durability> (Optional)
+                unbreakable: <True/False> (Optional)
+                flags: (Optional)
+                - '<Item Flag>'
+                - ...
+                skull-texture: <Encoded Skin Texture> (Optional)
+                enchantments: (Optional)
+                - '<Name>:<Level>'
+                - ...
+                potion-effects: (Optional)
+                - '<Name>:<Duration>:<Amplifier>'
+                - ...
+                display-name: '<Display Name>' (Optional)
+                lore: (Optional)
+                - '<Lore Line>'
+                - ...
+              min-amount: <Minimum Amount> (Optional) (Default: 1)
+              max-amount: <Maximum Amount> (Optional) (Default: 1)
+              drop-chance: <Drop Chance> (Optional) (Default: 100.0)
