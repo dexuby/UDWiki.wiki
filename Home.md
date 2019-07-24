@@ -79,3 +79,28 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
       - ...
 
 ### Quick Start: File Configuration
+    id: '<Drug Id>'
+    legal: <True/False> (Optional) (Default: False)
+    sell-price: <Sell Price> (Optional) (Default: 0.0)
+    buy-price: <Buy Price> (Optional) (Default: 0.0)
+    effect-duration: <Duration> (Optional) (Default: 20) (In Ticks)
+    item:
+      type: '<Material>'
+      amount: <Amount> (Optional)
+      durability: <Durability> (Optional)
+      unbreakable: <True/False> (Optional)
+      flags: (Optional)
+      - '<Item Flag>'
+      - ...
+      skull-texture: <Encoded Skin Texture> (Optional)
+      enchantments: (Optional)
+      - '<Name>:<Level>'
+      - ...
+      potion-effects: (Optional)
+      - '<Name>:<Duration>:<Amplifier>'
+      - ...
+      display-name: '<Display Name>' (Optional)
+      lore: (Optional)
+      - '<Lore Line>'
+      - ...
+  test:
