@@ -134,3 +134,22 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
             - ...
           damage-on-consume: <True/False> (Optional) (Default: False)
           remove-on-consume: <True/False> (Optional) (Default: False)
+    consume-actions:
+      '1':
+        type: '<CHAT_MESSAGE/COMMAND/PARTICLE_EFFECT/POTION_EFFECT/SOUND_EFFECT>'
+        delay: <Delay> (Optional) (In Ticks)
+        chance: <Trigger Chance> (Optional) (Default: 100.0)
+        chat-message: '<Message>' (Only if CHAT_MESSAGE)
+        command: '<Command>' (Only if COMMAND)
+        particle: '<Name>' (Only if PARTICLE_EFFECT)
+        count: <Particle Count> (Optional) (Default: 1) (Only if PARTICLE_EFFECT)
+        direction-multiplier: <Multiplier> (Optional) (Default: 1.0) (Only if PARTICLE_EFFECT)
+        offset-x: <Offset> (Optional) (Default: 0.0) (Only if PARTICLE_EFFECT)
+        offset-y: <Offset> (Optional) (Default: 0.0) (Only if PARTICLE_EFFECT)
+        offset-z: <Offset> (Optional) (Default: 0.0) (Only if PARTICLE_EFFECT)
+        extra: <Value> (Optional) (Default: 1.0) (Only if PARTICLE_EFFECT)
+        potion: '<Name>' (Only if POTION_EFFECT)
+        duration: <Duration> (Optional) (Default: 20) (In Ticks) (Only if POTION_EFFECT)
+        amplifier: <Amplifier> (Optional) (Default: 0) (Only if POTION_EFFECT)
+        ambient: <True/False> (Optional) (Default: False) (Only if POTION_EFFECT)
+        particles: <True/False> (Optional) (Default: False) (Only if POTION_EFFECT)
