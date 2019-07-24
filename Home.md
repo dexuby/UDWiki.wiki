@@ -406,7 +406,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
           data: (Optional)
           - '<Block Data Segment>'
           - ...
-      plant-grow-whitelist: (Optional)
+      grow-block-whitelist: (Optional)
         '1':
           type: '<Material>'
           data: (Optional)
