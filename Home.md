@@ -136,28 +136,148 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
           remove-on-consume: <True/False> (Optional) (Default: False)
     consume-actions:
       '1':
-        type: '<CHAT_MESSAGE/COMMAND/PARTICLE_EFFECT/POTION_EFFECT/SOUND_EFFECT>'
+        type: 'CHAT_MESSAGE'
         delay: <Delay> (Optional) (In Ticks)
         chance: <Trigger Chance> (Optional) (Default: 100.0)
-
-        chat-message: '<Message>' (Only if CHAT_MESSAGE)
-
-        command: '<Command>' (Only if COMMAND)
-
-        particle: '<Name>' (Only if PARTICLE_EFFECT)
-        count: <Particle Count> (Optional) (Default: 1) (Only if PARTICLE_EFFECT)
-        direction-multiplier: <Multiplier> (Optional) (Default: 1.0) (Only if PARTICLE_EFFECT)
-        offset-x: <Offset> (Optional) (Default: 0.0) (Only if PARTICLE_EFFECT)
-        offset-y: <Offset> (Optional) (Default: 0.0) (Only if PARTICLE_EFFECT)
-        offset-z: <Offset> (Optional) (Default: 0.0) (Only if PARTICLE_EFFECT)
-        extra: <Value> (Optional) (Default: 1.0) (Only if PARTICLE_EFFECT)
-
-        potion: '<Name>' (Only if POTION_EFFECT)
-        duration: <Duration> (Optional) (Default: 20) (In Ticks) (Only if POTION_EFFECT)
-        amplifier: <Amplifier> (Optional) (Default: 0) (Only if POTION_EFFECT)
-        ambient: <True/False> (Optional) (Default: False) (Only if POTION_EFFECT)
-        particles: <True/False> (Optional) (Default: False) (Only if POTION_EFFECT)
-
-        sound: '<Name>' (Only if SOUND_EFFECT)
-        volume: <Volume> (Optional) (Default: 1.0) (Only if SOUND_EFFECT)
-        pitch: <Pitch> (Optional) (Default: 1.0) (Only if SOUND_EFFECT)
+        chat-message: '<Message>'
+      '2':
+        type: 'COMMAND'
+        delay: <Delay> (Optional) (In Ticks)
+        chance: <Trigger Chance> (Optional) (Default: 100.0)
+        command: '<Command>'
+      '3':
+        type: 'PARTICLE_EFFECT'
+        delay: <Delay> (Optional) (In Ticks)
+        chance: <Trigger Chance> (Optional) (Default: 100.0)
+        particle: '<Name>'
+        count: <Particle Count> (Optional) (Default: 1)
+        direction-multiplier: <Multiplier> (Optional) (Default: 1.0)
+        offset-x: <Offset> (Optional) (Default: 0.0)
+        offset-y: <Offset> (Optional) (Default: 0.0)
+        offset-z: <Offset> (Optional) (Default: 0.0)
+        extra: <Value> (Optional) (Default: 1.0)
+      '4':
+        type: 'POTION_EFFECT'
+        delay: <Delay> (Optional) (In Ticks)
+        chance: <Trigger Chance> (Optional) (Default: 100.0)
+        potion: '<Name>'
+        duration: <Duration> (Optional) (Default: 20) (In Ticks)
+        amplifier: <Amplifier> (Optional) (Default: 0)
+        ambient: <True/False> (Optional) (Default: False)
+        particles: <True/False> (Optional) (Default: False)
+      '5':
+        type: 'SOUND_EFFECT'
+        delay: <Delay> (Optional) (In Ticks)
+        chance: <Trigger Chance> (Optional) (Default: 100.0)
+        sound: '<Name>'
+        volume: <Volume> (Optional) (Default: 1.0)
+        pitch: <Pitch> (Optional) (Default: 1.0)
+    multipliers:
+      '1':
+        type: 'HAND_DAMAGE'
+        multiplier: <Multiplier> (Example: 1.5)
+      '2':
+        type: 'WEAPON_DAMAGE'
+        multiplier: <Multiplier> (Example: 1.5)
+      '3':
+        type: 'INCOMING_DAMAGE'
+        multiplier: <Multiplier> (Example: 1.5)
+      '4':
+        type: 'LIFE_STEAL'
+        multiplier: <Multiplier> (Example: 1.5)
+      '5':
+        type: 'JOBS_MONEY_EARNING'
+        multiplier: <Multiplier> (Example: 1.5)
+      '6':
+        type: 'JOBS_EXP_EARNING'
+        multiplier: <Multiplier> (Example: 1.5)
+      '7':
+        type: 'MCMMO_EXP_EARNING'
+        multiplier: <Multiplier> (Example: 1.5)
+    crafting-recipes:
+      '1':
+        type: SHAPED
+        shape:
+        - 'X X'
+        - ' Y '
+        - 'X X'
+        ingredients:
+          '<Ingredient Character>':
+            type: '<Material>'
+            amount: <Amount> (Optional)
+            durability: <Durability> (Optional)
+            unbreakable: <True/False> (Optional)
+            flags: (Optional)
+            - '<Item Flag>'
+            - ...
+            skull-texture: <Encoded Skin Texture> (Optional)
+            enchantments: (Optional)
+            - '<Name>:<Level>'
+            - ...
+            potion-effects: (Optional)
+            - '<Name>:<Duration>:<Amplifier>'
+            - ...
+            display-name: '<Display Name>' (Optional)
+            lore: (Optional)
+            - '<Lore Line>'
+            - ...
+        result:
+          type: '<Material>'
+          amount: <Amount> (Optional)
+          durability: <Durability> (Optional)
+          unbreakable: <True/False> (Optional)
+          flags: (Optional)
+          - '<Item Flag>'
+          - ...
+          skull-texture: <Encoded Skin Texture> (Optional)
+          enchantments: (Optional)
+          - '<Name>:<Level>'
+          - ...
+          potion-effects: (Optional)
+          - '<Name>:<Duration>:<Amplifier>'
+          - ...
+          display-name: '<Display Name>' (Optional)
+          lore: (Optional)
+          - '<Lore Line>'
+          - ...
+      '2':
+        type: SHAPELESS
+        ingredients:
+          '1':
+            type: '<Material>'
+            amount: <Amount> (Optional)
+            durability: <Durability> (Optional)
+            unbreakable: <True/False> (Optional)
+            flags: (Optional)
+            - '<Item Flag>'
+            - ...
+            skull-texture: <Encoded Skin Texture> (Optional)
+            enchantments: (Optional)
+            - '<Name>:<Level>'
+            - ...
+            potion-effects: (Optional)
+            - '<Name>:<Duration>:<Amplifier>'
+            - ...
+            display-name: '<Display Name>' (Optional)
+            lore: (Optional)
+            - '<Lore Line>'
+            - ...
+        result:
+          type: '<Material>'
+          amount: <Amount> (Optional)
+          durability: <Durability> (Optional)
+          unbreakable: <True/False> (Optional)
+          flags: (Optional)
+          - '<Item Flag>'
+          - ...
+          skull-texture: <Encoded Skin Texture> (Optional)
+          enchantments: (Optional)
+          - '<Name>:<Level>'
+          - ...
+          potion-effects: (Optional)
+          - '<Name>:<Duration>:<Amplifier>'
+          - ...
+          display-name: '<Display Name>' (Optional)
+          lore: (Optional)
+          - '<Lore Line>'
+          - ...
