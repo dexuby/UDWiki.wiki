@@ -2,6 +2,7 @@
 
 Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
 
+# Quick Start: config.yml
     block-shutdown-save: <True/False> (Optional) (Default: False)
     npc-dealers: (Optional)
       '<NPC ID>':
