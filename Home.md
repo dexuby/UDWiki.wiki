@@ -103,7 +103,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
       lore: (Optional)
       - '<Lore Line>'
       - ...
-    consume-conditions:
+    consume-conditions: (Optional)
       sneak-required: <True/False> (Optional) (Default: False)
       disabled-world-list: (Optional)
       - '<World Name>'
@@ -134,7 +134,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
             - ...
           damage-on-consume: <True/False> (Optional) (Default: False)
           remove-on-consume: <True/False> (Optional) (Default: False)
-    consume-actions:
+    consume-actions: (Optional)
       '1':
         type: 'CHAT_MESSAGE'
         delay: <Delay> (Optional) (In Ticks)
@@ -172,7 +172,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
         sound: '<Name>'
         volume: <Volume> (Optional) (Default: 1.0)
         pitch: <Pitch> (Optional) (Default: 1.0)
-    multipliers:
+    multipliers: (Optional)
       '1':
         type: 'HAND_DAMAGE'
         multiplier: <Multiplier> (Example: 1.5)
@@ -194,7 +194,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
       '7':
         type: 'MCMMO_EXP_EARNING'
         multiplier: <Multiplier> (Example: 1.5)
-    crafting-recipes:
+    crafting-recipes: (Optional)
       '1':
         type: SHAPED
         shape:
@@ -281,7 +281,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
           lore: (Optional)
           - '<Lore Line>'
           - ...
-    furnace-recipes:
+    furnace-recipes: (Optional)
       '1':
         input:
           type: '<Material>'
@@ -323,3 +323,31 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
           - ...
         experience: <Experience Amount> (Optional) (Default: 0.0)
         cooking-time: <Duration> (Optional) (Default: 200) (In Ticks)
+    related-goods: (Optional)
+      '<Related Good Id>':
+        item:
+          type: '<Material>'
+          amount: <Amount> (Optional)
+          durability: <Durability> (Optional)
+          unbreakable: <True/False> (Optional)
+          flags: (Optional)
+          - '<Item Flag>'
+          - ...
+          skull-texture: <Encoded Skin Texture> (Optional)
+          enchantments: (Optional)
+          - '<Name>:<Level>'
+          - ...
+          potion-effects: (Optional)
+          - '<Name>:<Duration>:<Amplifier>'
+          - ...
+          display-name: '<Display Name>' (Optional)
+          lore: (Optional)
+          - '<Lore Line>'
+          - ...
+        sell-price: <Sell Price> (Optional) (Default: 0.0)
+        buy-price: <Buy Price> (Optional) (Default: 0.0)
+    growing: (Optional)
+      auto-replant: (Optional)
+        enabled: <True/False> (Optional) (Default: False)
+        requires-seed: <True/False> (Optional) (Default: False)
+      random-grow-chance: <Grow Chance> (Optional)
