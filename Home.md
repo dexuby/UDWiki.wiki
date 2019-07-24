@@ -155,7 +155,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
         offset-x: <Offset> (Optional) (Default: 0.0)
         offset-y: <Offset> (Optional) (Default: 0.0)
         offset-z: <Offset> (Optional) (Default: 0.0)
-        extra: <Value> (Optional) (Default: 1.0)
+        extra: <Value> (Optional) (Default: 0.0)
       '4':
         type: 'POTION_EFFECT'
         delay: <Delay> (Optional) (In Ticks)
