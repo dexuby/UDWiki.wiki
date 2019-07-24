@@ -103,4 +103,34 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
       lore: (Optional)
       - '<Lore Line>'
       - ...
-  test:
+    consume-conditions:
+      sneak-required: <True/False> (Optional) (Default: False)
+      disabled-world-list: (Optional)
+      - '<World Name>'
+      - ...
+      disabled-region-list: (Optional)
+      - '<Region Id>'
+      - ...
+      required-item-list: (Optional)
+        '1':
+          item:
+            type: '<Material>'
+            amount: <Amount> (Optional)
+            durability: <Durability> (Optional)
+            unbreakable: <True/False> (Optional)
+            flags: (Optional)
+            - '<Item Flag>'
+            - ...
+            skull-texture: <Encoded Skin Texture> (Optional)
+            enchantments: (Optional)
+            - '<Name>:<Level>'
+            - ...
+            potion-effects: (Optional)
+            - '<Name>:<Duration>:<Amplifier>'
+            - ...
+            display-name: '<Display Name>' (Optional)
+            lore: (Optional)
+            - '<Lore Line>'
+            - ...
+          damage-on-consume: <True/False> (Optional) (Default: False)
+          remove-on-consume: <True/False> (Optional) (Default: False)
