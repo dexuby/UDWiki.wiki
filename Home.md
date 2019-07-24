@@ -31,6 +31,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
           drops:
             '1':
               item:
+                link: '<FILE NAME>:<YAML PATH>' (Optional)
                 type: '<Material>'
                 amount: <Amount> (Optional)
                 durability: <Durability> (Optional)
@@ -55,6 +56,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
     fertilizers: (Optional)
       '<Fertilizer Id>':
         item:
+          link: '<FILE NAME>:<YAML PATH>' (Optional)
           type: '<Material>'
           amount: <Amount> (Optional)
           durability: <Durability> (Optional)
@@ -85,6 +87,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
     buy-price: <Buy Price> (Optional) (Default: 0.0)
     effect-duration: <Duration> (Optional) (Default: 20) (In Ticks)
     item:
+      link: '<FILE NAME>:<YAML PATH>' (Optional)
       type: '<Material>'
       amount: <Amount> (Optional)
       durability: <Durability> (Optional)
@@ -114,6 +117,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
       required-item-list: (Optional)
         '1':
           item:
+            link: '<FILE NAME>:<YAML PATH>' (Optional)
             type: '<Material>'
             amount: <Amount> (Optional)
             durability: <Durability> (Optional)
@@ -203,6 +207,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
         - 'X X'
         ingredients:
           '<Ingredient Character>':
+            link: '<FILE NAME>:<YAML PATH>' (Optional)
             type: '<Material>'
             amount: <Amount> (Optional)
             durability: <Durability> (Optional)
@@ -222,6 +227,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
             - '<Lore Line>'
             - ...
         result:
+          link: '<FILE NAME>:<YAML PATH>' (Optional)
           type: '<Material>'
           amount: <Amount> (Optional)
           durability: <Durability> (Optional)
@@ -244,6 +250,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
         type: SHAPELESS
         ingredients:
           '1':
+            link: '<FILE NAME>:<YAML PATH>' (Optional)
             type: '<Material>'
             amount: <Amount> (Optional)
             durability: <Durability> (Optional)
@@ -263,6 +270,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
             - '<Lore Line>'
             - ...
         result:
+          link: '<FILE NAME>:<YAML PATH>' (Optional)
           type: '<Material>'
           amount: <Amount> (Optional)
           durability: <Durability> (Optional)
@@ -284,6 +292,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
     furnace-recipes: (Optional)
       '1':
         input:
+          link: '<FILE NAME>:<YAML PATH>' (Optional)
           type: '<Material>'
           amount: <Amount> (Optional)
           durability: <Durability> (Optional)
@@ -303,6 +312,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
           - '<Lore Line>'
           - ...
         result:
+          link: '<FILE NAME>:<YAML PATH>' (Optional)
           type: '<Material>'
           amount: <Amount> (Optional)
           durability: <Durability> (Optional)
@@ -326,6 +336,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
     related-goods: (Optional)
       '<Related Good Id>':
         item:
+          link: '<FILE NAME>:<YAML PATH>' (Optional)
           type: '<Material>'
           amount: <Amount> (Optional)
           durability: <Durability> (Optional)
@@ -373,6 +384,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
           drops:
             '1':
               item:
+                link: '<FILE NAME>:<YAML PATH>' (Optional)
                 type: '<Material>'
                 amount: <Amount> (Optional)
                 durability: <Durability> (Optional)
@@ -413,6 +425,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
           - '<Block Data Segment>'
           - ...
       seed-item:
+        link: '<FILE NAME>:<YAML PATH>' (Optional)
         type: '<Material>'
         amount: <Amount> (Optional)
         durability: <Durability> (Optional)
