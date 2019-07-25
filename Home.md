@@ -28,6 +28,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
           entity-types: (Only if MOB)
           - '<Entity Type>'
           - ...
+          drop-limit: <Drop Limit> (Optional) (Example: 1)
           drops:
             '1':
               item:
@@ -381,6 +382,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
                 x: <Offset>
                 y: <Offset>
                 z: <Offset>
+          drop-limit: <Drop Limit> (Optional) (Example: 1)
           drops:
             '1':
               item:
