@@ -414,6 +414,9 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
       - '<Biome Name>'
       - ...
       required-world-time: 'DAY/NIGHT' (Optional)
+      weather-whitelist: (Optional)
+      - '<CLEAR/RAIN/THUNDER>'
+      - ...
       plant-block-whitelist: (Optional)
         '1':
           type: '<Material>'
