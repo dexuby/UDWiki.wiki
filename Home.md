@@ -3,119 +3,34 @@
 Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
 
 ### Quick Start: config.yml
-    block-shutdown-save: <True/False> (Optional) (Default: False)
-    npc-dealers: (Optional)
-      '<NPC ID>':
-        type: <SELL/BUY>
-    vanilla: (Optional)
-      auto-replant:
-        enabled: <True/False> (Optional) (Default: False)
-        blacklist: (Optional)
-        - '<Material>'
-        - ...
-      drops:
+```yaml
+block-shutdown-save: <True/False> (Optional) (Default: False)
+npc-dealers: (Optional)
+  '<NPC ID>':
+    type: <SELL/BUY>
+vanilla: (Optional)
+  auto-replant:
+    enabled: <True/False> (Optional) (Default: False)
+    blacklist: (Optional)
+    - '<Material>'
+    - ...
+  drops:
+    '1':
+      type: <BLOCK/MOB>
+      permission: <Permission>
+      override-drops: <True/False> (Optional) (Default: False)
+      override-exp: <True/False> (Optional) (Default: False)
+      blocks: (Only if BLOCK)
         '1':
-          type: <BLOCK/MOB>
-          permission: <Permission>
-          override-drops: <True/False> (Optional) (Default: False)
-          override-exp: <True/False> (Optional) (Default: False)
-          blocks: (Only if BLOCK)
-            '1':
-              type: '<Material>'
-              data: (Optional)
-              - '<Block Data Segment>'
-              - ...
-          entity-types: (Only if MOB)
-          - '<Entity Type>'
-          - ...
-          drop-limit: <Drop Limit> (Optional) (Example: 1)
-          drops:
-            '1':
-              item:
-                link: '<FILE NAME>:<YAML PATH>' (Optional)
-                type: '<Material>'
-                amount: <Amount> (Optional)
-                durability: <Durability> (Optional)
-                unbreakable: <True/False> (Optional)
-                flags: (Optional)
-                - '<Item Flag>'
-                - ...
-                skull-texture: <Encoded Skin Texture> (Optional)
-                enchantments: (Optional)
-                - '<Name>:<Level>'
-                - ...
-                potion-effects: (Optional)
-                - '<Name>:<Duration>:<Amplifier>'
-                - ...
-                display-name: '<Display Name>' (Optional)
-                lore: (Optional)
-                - '<Lore Line>'
-                - ...
-              min-amount: <Minimum Amount> (Optional) (Default: 1)
-              max-amount: <Maximum Amount> (Optional) (Default: 1)
-              drop-chance: <Drop Chance> (Optional) (Default: 100.0)
-    fertilizers: (Optional)
-      '<Fertilizer Id>':
-        item:
-          link: '<FILE NAME>:<YAML PATH>' (Optional)
           type: '<Material>'
-          amount: <Amount> (Optional)
-          durability: <Durability> (Optional)
-          unbreakable: <True/False> (Optional)
-          flags: (Optional)
-          - '<Item Flag>'
+          data: (Optional)
+          - '<Block Data Segment>'
           - ...
-          skull-texture: <Encoded Skin Texture> (Optional)
-          enchantments: (Optional)
-          - '<Name>:<Level>'
-          - ...
-          potion-effects: (Optional)
-          - '<Name>:<Duration>:<Amplifier>'
-          - ...
-          display-name: '<Display Name>' (Optional)
-          lore: (Optional)
-          - '<Lore Line>'
-          - ...
-      grow-amount: <Bonus Grow Time> (In Seconds)
-      drug-ids:
-      - '<Drug Id>'
+      entity-types: (Only if MOB)
+      - '<Entity Type>'
       - ...
-
-### Quick Start: File Configuration
-    id: '<Drug Id>'
-    legal: <True/False> (Optional) (Default: False)
-    sell-price: <Sell Price> (Optional) (Default: 0.0)
-    buy-price: <Buy Price> (Optional) (Default: 0.0)
-    effect-duration: <Duration> (Optional) (Default: 20) (In Ticks)
-    item:
-      link: '<FILE NAME>:<YAML PATH>' (Optional)
-      type: '<Material>'
-      amount: <Amount> (Optional)
-      durability: <Durability> (Optional)
-      unbreakable: <True/False> (Optional)
-      flags: (Optional)
-      - '<Item Flag>'
-      - ...
-      skull-texture: <Encoded Skin Texture> (Optional)
-      enchantments: (Optional)
-      - '<Name>:<Level>'
-      - ...
-      potion-effects: (Optional)
-      - '<Name>:<Duration>:<Amplifier>'
-      - ...
-      display-name: '<Display Name>' (Optional)
-      lore: (Optional)
-      - '<Lore Line>'
-      - ...
-    consume-conditions: (Optional)
-      sneak-required: <True/False> (Optional) (Default: False)
-      disabled-world-list: (Optional)
-      - '<World Name>'
-      - ...
-      disabled-region-list: (Optional)
-      - '<Region Id>'
-      - ...
-      required-item-list: (Optional)
+      drop-limit: <Drop Limit> (Optional) (Example: 1)
+      drops:
         '1':
           item:
             link: '<FILE NAME>:<YAML PATH>' (Optional)
@@ -137,299 +52,74 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
             lore: (Optional)
             - '<Lore Line>'
             - ...
-          damage-on-consume: <True/False> (Optional) (Default: False)
-          remove-on-consume: <True/False> (Optional) (Default: False)
-    consume-actions: (Optional)
-      '1':
-        type: 'CHAT_MESSAGE'
-        delay: <Delay> (Optional) (In Ticks)
-        chance: <Trigger Chance> (Optional) (Default: 100.0)
-        chat-message: '<Message>'
-      '2':
-        type: 'COMMAND'
-        delay: <Delay> (Optional) (In Ticks)
-        chance: <Trigger Chance> (Optional) (Default: 100.0)
-        command: '<Command>'
-      '3':
-        type: 'PARTICLE_EFFECT'
-        delay: <Delay> (Optional) (In Ticks)
-        chance: <Trigger Chance> (Optional) (Default: 100.0)
-        particle: '<Name>'
-        count: <Particle Count> (Optional) (Default: 1)
-        direction-multiplier: <Multiplier> (Optional) (Default: 1.0)
-        offset-x: <Offset> (Optional) (Default: 0.0)
-        offset-y: <Offset> (Optional) (Default: 0.0)
-        offset-z: <Offset> (Optional) (Default: 0.0)
-        extra: <Value> (Optional) (Default: 0.0)
-      '4':
-        type: 'POTION_EFFECT'
-        delay: <Delay> (Optional) (In Ticks)
-        chance: <Trigger Chance> (Optional) (Default: 100.0)
-        potion: '<Name>'
-        duration: <Duration> (Optional) (Default: 20) (In Ticks)
-        amplifier: <Amplifier> (Optional) (Default: 0)
-        ambient: <True/False> (Optional) (Default: False)
-        particles: <True/False> (Optional) (Default: False)
-      '5':
-        type: 'SOUND_EFFECT'
-        delay: <Delay> (Optional) (In Ticks)
-        chance: <Trigger Chance> (Optional) (Default: 100.0)
-        sound: '<Name>'
-        volume: <Volume> (Optional) (Default: 1.0)
-        pitch: <Pitch> (Optional) (Default: 1.0)
-    multipliers: (Optional)
-      '1':
-        type: 'HAND_DAMAGE'
-        multiplier: <Multiplier> (Example: 1.5)
-      '2':
-        type: 'WEAPON_DAMAGE'
-        multiplier: <Multiplier> (Example: 1.5)
-      '3':
-        type: 'INCOMING_DAMAGE'
-        multiplier: <Multiplier> (Example: 1.5)
-      '4':
-        type: 'LIFE_STEAL'
-        multiplier: <Multiplier> (Example: 1.5)
-      '5':
-        type: 'JOBS_MONEY_EARNING'
-        multiplier: <Multiplier> (Example: 1.5)
-      '6':
-        type: 'JOBS_EXP_EARNING'
-        multiplier: <Multiplier> (Example: 1.5)
-      '7':
-        type: 'MCMMO_EXP_EARNING'
-        multiplier: <Multiplier> (Example: 1.5)
-    crafting-recipes: (Optional)
-      '1':
-        type: SHAPED
-        shape:
-        - 'X X'
-        - ' Y '
-        - 'X X'
-        ingredients:
-          '<Ingredient Character>':
-            link: '<FILE NAME>:<YAML PATH>' (Optional)
-            type: '<Material>'
-            amount: <Amount> (Optional)
-            durability: <Durability> (Optional)
-            unbreakable: <True/False> (Optional)
-            flags: (Optional)
-            - '<Item Flag>'
-            - ...
-            skull-texture: <Encoded Skin Texture> (Optional)
-            enchantments: (Optional)
-            - '<Name>:<Level>'
-            - ...
-            potion-effects: (Optional)
-            - '<Name>:<Duration>:<Amplifier>'
-            - ...
-            display-name: '<Display Name>' (Optional)
-            lore: (Optional)
-            - '<Lore Line>'
-            - ...
-        result:
-          link: '<FILE NAME>:<YAML PATH>' (Optional)
-          type: '<Material>'
-          amount: <Amount> (Optional)
-          durability: <Durability> (Optional)
-          unbreakable: <True/False> (Optional)
-          flags: (Optional)
-          - '<Item Flag>'
-          - ...
-          skull-texture: <Encoded Skin Texture> (Optional)
-          enchantments: (Optional)
-          - '<Name>:<Level>'
-          - ...
-          potion-effects: (Optional)
-          - '<Name>:<Duration>:<Amplifier>'
-          - ...
-          display-name: '<Display Name>' (Optional)
-          lore: (Optional)
-          - '<Lore Line>'
-          - ...
-      '2':
-        type: SHAPELESS
-        ingredients:
-          '1':
-            link: '<FILE NAME>:<YAML PATH>' (Optional)
-            type: '<Material>'
-            amount: <Amount> (Optional)
-            durability: <Durability> (Optional)
-            unbreakable: <True/False> (Optional)
-            flags: (Optional)
-            - '<Item Flag>'
-            - ...
-            skull-texture: <Encoded Skin Texture> (Optional)
-            enchantments: (Optional)
-            - '<Name>:<Level>'
-            - ...
-            potion-effects: (Optional)
-            - '<Name>:<Duration>:<Amplifier>'
-            - ...
-            display-name: '<Display Name>' (Optional)
-            lore: (Optional)
-            - '<Lore Line>'
-            - ...
-        result:
-          link: '<FILE NAME>:<YAML PATH>' (Optional)
-          type: '<Material>'
-          amount: <Amount> (Optional)
-          durability: <Durability> (Optional)
-          unbreakable: <True/False> (Optional)
-          flags: (Optional)
-          - '<Item Flag>'
-          - ...
-          skull-texture: <Encoded Skin Texture> (Optional)
-          enchantments: (Optional)
-          - '<Name>:<Level>'
-          - ...
-          potion-effects: (Optional)
-          - '<Name>:<Duration>:<Amplifier>'
-          - ...
-          display-name: '<Display Name>' (Optional)
-          lore: (Optional)
-          - '<Lore Line>'
-          - ...
-    furnace-recipes: (Optional)
-      '1':
-        input:
-          link: '<FILE NAME>:<YAML PATH>' (Optional)
-          type: '<Material>'
-          amount: <Amount> (Optional)
-          durability: <Durability> (Optional)
-          unbreakable: <True/False> (Optional)
-          flags: (Optional)
-          - '<Item Flag>'
-          - ...
-          skull-texture: <Encoded Skin Texture> (Optional)
-          enchantments: (Optional)
-          - '<Name>:<Level>'
-          - ...
-          potion-effects: (Optional)
-          - '<Name>:<Duration>:<Amplifier>'
-          - ...
-          display-name: '<Display Name>' (Optional)
-          lore: (Optional)
-          - '<Lore Line>'
-          - ...
-        result:
-          link: '<FILE NAME>:<YAML PATH>' (Optional)
-          type: '<Material>'
-          amount: <Amount> (Optional)
-          durability: <Durability> (Optional)
-          unbreakable: <True/False> (Optional)
-          flags: (Optional)
-          - '<Item Flag>'
-          - ...
-          skull-texture: <Encoded Skin Texture> (Optional)
-          enchantments: (Optional)
-          - '<Name>:<Level>'
-          - ...
-          potion-effects: (Optional)
-          - '<Name>:<Duration>:<Amplifier>'
-          - ...
-          display-name: '<Display Name>' (Optional)
-          lore: (Optional)
-          - '<Lore Line>'
-          - ...
-        experience: <Experience Amount> (Optional) (Default: 0.0)
-        cooking-time: <Duration> (Optional) (Default: 200) (In Ticks)
-    related-goods: (Optional)
-      '<Related Good Id>':
-        item:
-          link: '<FILE NAME>:<YAML PATH>' (Optional)
-          type: '<Material>'
-          amount: <Amount> (Optional)
-          durability: <Durability> (Optional)
-          unbreakable: <True/False> (Optional)
-          flags: (Optional)
-          - '<Item Flag>'
-          - ...
-          skull-texture: <Encoded Skin Texture> (Optional)
-          enchantments: (Optional)
-          - '<Name>:<Level>'
-          - ...
-          potion-effects: (Optional)
-          - '<Name>:<Duration>:<Amplifier>'
-          - ...
-          display-name: '<Display Name>' (Optional)
-          lore: (Optional)
-          - '<Lore Line>'
-          - ...
-        sell-price: <Sell Price> (Optional) (Default: 0.0)
-        buy-price: <Buy Price> (Optional) (Default: 0.0)
-    growing: (Optional)
-      auto-replant: (Optional)
-        enabled: <True/False> (Optional) (Default: False)
-        requires-seed: <True/False> (Optional) (Default: False)
-      random-grow-chance: <Grow Chance> (Optional)
-      stages:
-        '1':
-          order-id: <Order Id> (Example: 0)
-          grown: <True/False> (Optional) (Default: False)
-          grow-delay: <Delay> (Optional) (Default: 0) (In Seconds)
-          blocks:
-            '1':
-              block-data:
-                type: '<Material>'
-                data: (Optional)
-                - '<Block Data Segment>'
-                - ...
-              skull-texture: '<Encoded Skin Texture>' (Optional)
-              random-rotation: <True/False> (Optional) (Default: False)
-              apply-physics: <True/False> (Optional) (Default: False)
-              offset:
-                x: <Offset>
-                y: <Offset>
-                z: <Offset>
-          drop-limit: <Drop Limit> (Optional) (Example: 1)
-          drops:
-            '1':
-              item:
-                link: '<FILE NAME>:<YAML PATH>' (Optional)
-                type: '<Material>'
-                amount: <Amount> (Optional)
-                durability: <Durability> (Optional)
-                unbreakable: <True/False> (Optional)
-                flags: (Optional)
-                - '<Item Flag>'
-                - ...
-                skull-texture: <Encoded Skin Texture> (Optional)
-                enchantments: (Optional)
-                - '<Name>:<Level>'
-                - ...
-                potion-effects: (Optional)
-                - '<Name>:<Duration>:<Amplifier>'
-                - ...
-                display-name: '<Display Name>' (Optional)
-                lore: (Optional)
-                - '<Lore Line>'
-                - ...
-              min-amount: <Minimum Amount> (Optional) (Default: 1)
-              max-amount: <Maximum Amount> (Optional) (Default: 1)
-              drop-chance: <Drop Chance> (Optional) (Default: 100.0)
-      water-required: <True/False> (Optional) (Default: False)
-      lava-required: <True/False> (Optional) (Default: False)
-      biome-whitelist: (Optional)
-      - '<Biome Name>'
+          min-amount: <Minimum Amount> (Optional) (Default: 1)
+          max-amount: <Maximum Amount> (Optional) (Default: 1)
+          drop-chance: <Drop Chance> (Optional) (Default: 100.0)
+fertilizers: (Optional)
+  '<Fertilizer Id>':
+    item:
+      link: '<FILE NAME>:<YAML PATH>' (Optional)
+      type: '<Material>'
+      amount: <Amount> (Optional)
+      durability: <Durability> (Optional)
+      unbreakable: <True/False> (Optional)
+      flags: (Optional)
+      - '<Item Flag>'
       - ...
-      required-world-time: 'DAY/NIGHT' (Optional)
-      weather-whitelist: (Optional)
-      - '<CLEAR/RAIN/THUNDER>'
+      skull-texture: <Encoded Skin Texture> (Optional)
+      enchantments: (Optional)
+      - '<Name>:<Level>'
       - ...
-      plant-block-whitelist: (Optional)
-        '1':
-          type: '<Material>'
-          data: (Optional)
-          - '<Block Data Segment>'
-          - ...
-      grow-block-whitelist: (Optional)
-        '1':
-          type: '<Material>'
-          data: (Optional)
-          - '<Block Data Segment>'
-          - ...
-      seed-item:
+      potion-effects: (Optional)
+      - '<Name>:<Duration>:<Amplifier>'
+      - ...
+      display-name: '<Display Name>' (Optional)
+      lore: (Optional)
+      - '<Lore Line>'
+      - ...
+  grow-amount: <Bonus Grow Time> (In Seconds)
+  drug-ids:
+  - '<Drug Id>'
+  - ...
+```
+### Quick Start: File Configuration
+```yaml
+id: '<Drug Id>'
+legal: <True/False> (Optional) (Default: False)
+sell-price: <Sell Price> (Optional) (Default: 0.0)
+buy-price: <Buy Price> (Optional) (Default: 0.0)
+effect-duration: <Duration> (Optional) (Default: 20) (In Ticks)
+item:
+  link: '<FILE NAME>:<YAML PATH>' (Optional)
+  type: '<Material>'
+  amount: <Amount> (Optional)
+  durability: <Durability> (Optional)
+  unbreakable: <True/False> (Optional)
+  flags: (Optional)
+  - '<Item Flag>'
+  - ...
+  skull-texture: <Encoded Skin Texture> (Optional)
+  enchantments: (Optional)
+  - '<Name>:<Level>'
+  - ...
+  potion-effects: (Optional)
+  - '<Name>:<Duration>:<Amplifier>'
+  - ...
+  display-name: '<Display Name>' (Optional)
+  lore: (Optional)
+  - '<Lore Line>'
+  - ...
+consume-conditions: (Optional)
+  sneak-required: <True/False> (Optional) (Default: False)
+  disabled-world-list: (Optional)
+  - '<World Name>'
+  - ...
+  disabled-region-list: (Optional)
+  - '<Region Id>'
+  - ...
+  required-item-list: (Optional)
+    '1':
+      item:
         link: '<FILE NAME>:<YAML PATH>' (Optional)
         type: '<Material>'
         amount: <Amount> (Optional)
@@ -449,3 +139,316 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
         lore: (Optional)
         - '<Lore Line>'
         - ...
+      damage-on-consume: <True/False> (Optional) (Default: False)
+      remove-on-consume: <True/False> (Optional) (Default: False)
+consume-actions: (Optional)
+  '1':
+    type: 'CHAT_MESSAGE'
+    delay: <Delay> (Optional) (In Ticks)
+    chance: <Trigger Chance> (Optional) (Default: 100.0)
+    chat-message: '<Message>'
+  '2':
+    type: 'COMMAND'
+    delay: <Delay> (Optional) (In Ticks)
+    chance: <Trigger Chance> (Optional) (Default: 100.0)
+    command: '<Command>'
+  '3':
+    type: 'PARTICLE_EFFECT'
+    delay: <Delay> (Optional) (In Ticks)
+    chance: <Trigger Chance> (Optional) (Default: 100.0)
+    particle: '<Name>'
+    count: <Particle Count> (Optional) (Default: 1)
+    direction-multiplier: <Multiplier> (Optional) (Default: 1.0)
+    offset-x: <Offset> (Optional) (Default: 0.0)
+    offset-y: <Offset> (Optional) (Default: 0.0)
+    offset-z: <Offset> (Optional) (Default: 0.0)
+    extra: <Value> (Optional) (Default: 0.0)
+  '4':
+    type: 'POTION_EFFECT'
+    delay: <Delay> (Optional) (In Ticks)
+    chance: <Trigger Chance> (Optional) (Default: 100.0)
+    potion: '<Name>'
+    duration: <Duration> (Optional) (Default: 20) (In Ticks)
+    amplifier: <Amplifier> (Optional) (Default: 0)
+    ambient: <True/False> (Optional) (Default: False)
+    particles: <True/False> (Optional) (Default: False)
+  '5':
+    type: 'SOUND_EFFECT'
+    delay: <Delay> (Optional) (In Ticks)
+    chance: <Trigger Chance> (Optional) (Default: 100.0)
+    sound: '<Name>'
+    volume: <Volume> (Optional) (Default: 1.0)
+    pitch: <Pitch> (Optional) (Default: 1.0)
+multipliers: (Optional)
+  '1':
+    type: 'HAND_DAMAGE'
+    multiplier: <Multiplier> (Example: 1.5)
+  '2':
+    type: 'WEAPON_DAMAGE'
+    multiplier: <Multiplier> (Example: 1.5)
+  '3':
+    type: 'INCOMING_DAMAGE'
+    multiplier: <Multiplier> (Example: 1.5)
+  '4':
+    type: 'LIFE_STEAL'
+    multiplier: <Multiplier> (Example: 1.5)
+  '5':
+    type: 'JOBS_MONEY_EARNING'
+    multiplier: <Multiplier> (Example: 1.5)
+  '6':
+    type: 'JOBS_EXP_EARNING'
+    multiplier: <Multiplier> (Example: 1.5)
+  '7':
+    type: 'MCMMO_EXP_EARNING'
+    multiplier: <Multiplier> (Example: 1.5)
+crafting-recipes: (Optional)
+  '1':
+    type: SHAPED
+    shape:
+    - 'X X'
+    - ' Y '
+    - 'X X'
+    ingredients:
+      '<Ingredient Character>':
+        link: '<FILE NAME>:<YAML PATH>' (Optional)
+        type: '<Material>'
+        amount: <Amount> (Optional)
+        durability: <Durability> (Optional)
+        unbreakable: <True/False> (Optional)
+        flags: (Optional)
+        - '<Item Flag>'
+        - ...
+        skull-texture: <Encoded Skin Texture> (Optional)
+        enchantments: (Optional)
+        - '<Name>:<Level>'
+        - ...
+        potion-effects: (Optional)
+        - '<Name>:<Duration>:<Amplifier>'
+        - ...
+        display-name: '<Display Name>' (Optional)
+        lore: (Optional)
+        - '<Lore Line>'
+        - ...
+    result:
+      link: '<FILE NAME>:<YAML PATH>' (Optional)
+      type: '<Material>'
+      amount: <Amount> (Optional)
+      durability: <Durability> (Optional)
+      unbreakable: <True/False> (Optional)
+      flags: (Optional)
+      - '<Item Flag>'
+      - ...
+      skull-texture: <Encoded Skin Texture> (Optional)
+      enchantments: (Optional)
+      - '<Name>:<Level>'
+      - ...
+      potion-effects: (Optional)
+      - '<Name>:<Duration>:<Amplifier>'
+      - ...
+      display-name: '<Display Name>' (Optional)
+      lore: (Optional)
+      - '<Lore Line>'
+      - ...
+  '2':
+    type: SHAPELESS
+    ingredients:
+      '1':
+        link: '<FILE NAME>:<YAML PATH>' (Optional)
+        type: '<Material>'
+        amount: <Amount> (Optional)
+        durability: <Durability> (Optional)
+        unbreakable: <True/False> (Optional)
+        flags: (Optional)
+        - '<Item Flag>'
+        - ...
+        skull-texture: <Encoded Skin Texture> (Optional)
+        enchantments: (Optional)
+        - '<Name>:<Level>'
+        - ...
+        potion-effects: (Optional)
+        - '<Name>:<Duration>:<Amplifier>'
+        - ...
+        display-name: '<Display Name>' (Optional)
+        lore: (Optional)
+        - '<Lore Line>'
+        - ...
+    result:
+      link: '<FILE NAME>:<YAML PATH>' (Optional)
+      type: '<Material>'
+      amount: <Amount> (Optional)
+      durability: <Durability> (Optional)
+      unbreakable: <True/False> (Optional)
+      flags: (Optional)
+      - '<Item Flag>'
+      - ...
+      skull-texture: <Encoded Skin Texture> (Optional)
+      enchantments: (Optional)
+      - '<Name>:<Level>'
+      - ...
+      potion-effects: (Optional)
+      - '<Name>:<Duration>:<Amplifier>'
+      - ...
+      display-name: '<Display Name>' (Optional)
+      lore: (Optional)
+      - '<Lore Line>'
+      - ...
+furnace-recipes: (Optional)
+  '1':
+    input:
+      link: '<FILE NAME>:<YAML PATH>' (Optional)
+      type: '<Material>'
+      amount: <Amount> (Optional)
+      durability: <Durability> (Optional)
+      unbreakable: <True/False> (Optional)
+      flags: (Optional)
+      - '<Item Flag>'
+      - ...
+      skull-texture: <Encoded Skin Texture> (Optional)
+      enchantments: (Optional)
+      - '<Name>:<Level>'
+      - ...
+      potion-effects: (Optional)
+      - '<Name>:<Duration>:<Amplifier>'
+      - ...
+      display-name: '<Display Name>' (Optional)
+      lore: (Optional)
+      - '<Lore Line>'
+      - ...
+    result:
+      link: '<FILE NAME>:<YAML PATH>' (Optional)
+      type: '<Material>'
+      amount: <Amount> (Optional)
+      durability: <Durability> (Optional)
+      unbreakable: <True/False> (Optional)
+      flags: (Optional)
+      - '<Item Flag>'
+      - ...
+      skull-texture: <Encoded Skin Texture> (Optional)
+      enchantments: (Optional)
+      - '<Name>:<Level>'
+      - ...
+      potion-effects: (Optional)
+      - '<Name>:<Duration>:<Amplifier>'
+      - ...
+      display-name: '<Display Name>' (Optional)
+      lore: (Optional)
+      - '<Lore Line>'
+      - ...
+    experience: <Experience Amount> (Optional) (Default: 0.0)
+    cooking-time: <Duration> (Optional) (Default: 200) (In Ticks)
+related-goods: (Optional)
+  '<Related Good Id>':
+    item:
+      link: '<FILE NAME>:<YAML PATH>' (Optional)
+      type: '<Material>'
+      amount: <Amount> (Optional)
+      durability: <Durability> (Optional)
+      unbreakable: <True/False> (Optional)
+      flags: (Optional)
+      - '<Item Flag>'
+      - ...
+      skull-texture: <Encoded Skin Texture> (Optional)
+      enchantments: (Optional)
+      - '<Name>:<Level>'
+      - ...
+      potion-effects: (Optional)
+      - '<Name>:<Duration>:<Amplifier>'
+      - ...
+      display-name: '<Display Name>' (Optional)
+      lore: (Optional)
+      - '<Lore Line>'
+      - ...
+    sell-price: <Sell Price> (Optional) (Default: 0.0)
+    buy-price: <Buy Price> (Optional) (Default: 0.0)
+growing: (Optional)
+  auto-replant: (Optional)
+    enabled: <True/False> (Optional) (Default: False)
+    requires-seed: <True/False> (Optional) (Default: False)
+  random-grow-chance: <Grow Chance> (Optional)
+  stages:
+    '1':
+      order-id: <Order Id> (Example: 0)
+      grown: <True/False> (Optional) (Default: False)
+      grow-delay: <Delay> (Optional) (Default: 0) (In Seconds)
+      blocks:
+        '1':
+          block-data:
+            type: '<Material>'
+            data: (Optional)
+            - '<Block Data Segment>'
+            - ...
+          skull-texture: '<Encoded Skin Texture>' (Optional)
+          random-rotation: <True/False> (Optional) (Default: False)
+          apply-physics: <True/False> (Optional) (Default: False)
+          offset:
+            x: <Offset>
+            y: <Offset>
+            z: <Offset>
+      drop-limit: <Drop Limit> (Optional) (Example: 1)
+      drops:
+        '1':
+          item:
+            link: '<FILE NAME>:<YAML PATH>' (Optional)
+            type: '<Material>'
+            amount: <Amount> (Optional)
+            durability: <Durability> (Optional)
+            unbreakable: <True/False> (Optional)
+            flags: (Optional)
+            - '<Item Flag>'
+            - ...
+            skull-texture: <Encoded Skin Texture> (Optional)
+            enchantments: (Optional)
+            - '<Name>:<Level>'
+            - ...
+            potion-effects: (Optional)
+            - '<Name>:<Duration>:<Amplifier>'
+            - ...
+            display-name: '<Display Name>' (Optional)
+            lore: (Optional)
+            - '<Lore Line>'
+            - ...
+          min-amount: <Minimum Amount> (Optional) (Default: 1)
+          max-amount: <Maximum Amount> (Optional) (Default: 1)
+          drop-chance: <Drop Chance> (Optional) (Default: 100.0)
+  water-required: <True/False> (Optional) (Default: False)
+  lava-required: <True/False> (Optional) (Default: False)
+  biome-whitelist: (Optional)
+  - '<Biome Name>'
+  - ...
+  required-world-time: 'DAY/NIGHT' (Optional)
+  weather-whitelist: (Optional)
+  - '<CLEAR/RAIN/THUNDER>'
+  - ...
+  plant-block-whitelist: (Optional)
+    '1':
+      type: '<Material>'
+      data: (Optional)
+      - '<Block Data Segment>'
+      - ...
+  grow-block-whitelist: (Optional)
+    '1':
+      type: '<Material>'
+      data: (Optional)
+      - '<Block Data Segment>'
+      - ...
+  seed-item:
+    link: '<FILE NAME>:<YAML PATH>' (Optional)
+    type: '<Material>'
+    amount: <Amount> (Optional)
+    durability: <Durability> (Optional)
+    unbreakable: <True/False> (Optional)
+    flags: (Optional)
+    - '<Item Flag>'
+    - ...
+    skull-texture: <Encoded Skin Texture> (Optional)
+    enchantments: (Optional)
+    - '<Name>:<Level>'
+    - ...
+    potion-effects: (Optional)
+    - '<Name>:<Duration>:<Amplifier>'
+    - ...
+    display-name: '<Display Name>' (Optional)
+    lore: (Optional)
+    - '<Lore Line>'
+    - ...
+```
