@@ -16,7 +16,7 @@ vanilla: (Optional)
     - ...
   drops:
     '1':
-      type: <BLOCK/MOB>
+      type: <BLOCK/MOB/FISHING>
       permission: <Permission>
       override-drops: <True/False> (Optional) (Default: False)
       override-exp: <True/False> (Optional) (Default: False)
@@ -28,6 +28,9 @@ vanilla: (Optional)
           - ...
       entity-types: (Only if MOB)
       - '<Entity Type>'
+      - ...
+      fish-types: (Only if FISHING)
+      - '<Fish Material>'
       - ...
       drop-limit: <Drop Limit> (Optional) (Example: 1)
       drops:
