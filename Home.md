@@ -20,7 +20,7 @@ vanilla: (Optional)
       permission: <Permission>
       override-drops: <True/False> (Optional) (Default: False)
       override-exp: <True/False> (Optional) (Default: False)
-      experience: <Experience> (Optional) (Example: 10) (Only if BLOCK/MOB/FISHING)
+      experience: <Amount> (Optional) (Example: 10) (Only if BLOCK/MOB/FISHING)
       blocks: (Only if BLOCK)
         '1':
           type: '<Material>'
