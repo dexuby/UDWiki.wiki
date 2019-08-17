@@ -157,6 +157,16 @@ consume-actions: (Optional)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
     command: '<Command>'
   '3':
+    type: 'FEED'
+    delay: <Delay> (Optional) (In Ticks)
+    chance: <Trigger Chance> (Optional) (Default: 100.0)
+    amount: <Amount> (Optional) (Default: 1)
+  '4':
+    type: 'HEAL'
+    delay: <Delay> (Optional) (In Ticks)
+    chance: <Trigger Chance> (Optional) (Default: 100.0)
+    amount: <Amount> (Optional) (Default: 1.0)
+  '5':
     type: 'PARTICLE_EFFECT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
@@ -167,7 +177,7 @@ consume-actions: (Optional)
     offset-y: <Offset> (Optional) (Default: 0.0)
     offset-z: <Offset> (Optional) (Default: 0.0)
     extra: <Value> (Optional) (Default: 0.0)
-  '4':
+  '6':
     type: 'POTION_EFFECT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
@@ -176,7 +186,7 @@ consume-actions: (Optional)
     amplifier: <Amplifier> (Optional) (Default: 0)
     ambient: <True/False> (Optional) (Default: False)
     particles: <True/False> (Optional) (Default: False)
-  '5':
+  '7':
     type: 'SOUND_EFFECT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
