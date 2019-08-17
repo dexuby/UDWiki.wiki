@@ -145,6 +145,7 @@ consume-conditions: (Optional)
         - ...
       damage-on-consume: <True/False> (Optional) (Default: False)
       remove-on-consume: <True/False> (Optional) (Default: False)
+reset-on-consume: <True/False> (Optional) (Default: False)
 consume-actions: (Optional)
   '1':
     type: 'CHAT_MESSAGE'
