@@ -5,6 +5,7 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
 ### Quick Start: config.yml
 ```yaml
 block-shutdown-save: <True/False> (Optional) (Default: False)
+player-plant-limit: <Amount> (Optional) (Default: 0 (Disabled))
 npc-dealers: (Optional)
   '<NPC ID>':
     type: <SELL/BUY>
