@@ -441,12 +441,20 @@ growing: (Optional)
       data: (Optional)
       - '<Block Data Segment>'
       - ...
+      offset: (Optional)
+        x: <Offset>
+        y: <Offset>
+        z: <Offset>
   grow-block-whitelist: (Optional)
     '1':
       type: '<Material>'
       data: (Optional)
       - '<Block Data Segment>'
       - ...
+      offset: (Optional)
+        x: <Offset>
+        y: <Offset>
+        z: <Offset>
   seed-item:
     link: '<FILE NAME>:<YAML PATH>' (Optional)
     type: '<Material>'
