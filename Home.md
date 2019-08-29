@@ -509,6 +509,7 @@ growing: (Optional)
         x: <Offset>
         y: <Offset>
         z: <Offset>
+      required: <True/False> (Optional) (Default: False)
   grow-block-whitelist: (Optional)
     '1':
       type: '<Material>'
@@ -519,6 +520,7 @@ growing: (Optional)
         x: <Offset>
         y: <Offset>
         z: <Offset>
+      required: <True/False> (Optional) (Default: False)
   seed-item:
     link: '<FILE NAME>:<YAML PATH>' (Optional)
     type: '<Material>'
