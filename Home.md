@@ -17,21 +17,85 @@ vanilla: (Optional)
     - ...
   drops:
     '1':
-      type: <BLOCK/MOB/FISHING>
+      type: 'BLOCK'
       permission: <Permission>
       override-drops: <True/False> (Optional) (Default: False)
       override-exp: <True/False> (Optional) (Default: False)
-      experience: <Amount> (Optional) (Example: 10) (Only if BLOCK/MOB/FISHING)
-      blocks: (Only if BLOCK)
+      experience: <Amount> (Optional) (Example: 10)
+      blocks:
         '1':
           type: '<Material>'
           data: (Optional)
           - '<Block Data Segment>'
           - ...
-      entity-types: (Only if MOB)
+      drop-limit: <Drop Limit> (Optional) (Example: 1)
+      drops:
+        '1':
+          item:
+            link: '<FILE NAME>:<YAML PATH>' (Optional)
+            type: '<Material>'
+            amount: <Amount> (Optional)
+            durability: <Durability> (Optional)
+            unbreakable: <True/False> (Optional)
+            flags: (Optional)
+            - '<Item Flag>'
+            - ...
+            skull-texture: <Encoded Skin Texture> (Optional)
+            enchantments: (Optional)
+            - '<Name>:<Level>'
+            - ...
+            potion-effects: (Optional)
+            - '<Name>:<Duration>:<Amplifier>'
+            - ...
+            display-name: '<Display Name>' (Optional)
+            lore: (Optional)
+            - '<Lore Line>'
+            - ...
+          min-amount: <Minimum Amount> (Optional) (Default: 1)
+          max-amount: <Maximum Amount> (Optional) (Default: 1)
+          drop-chance: <Drop Chance> (Optional) (Default: 100.0)
+    '2':
+      type: 'MOB'
+      permission: <Permission>
+      override-drops: <True/False> (Optional) (Default: False)
+      override-exp: <True/False> (Optional) (Default: False)
+      experience: <Amount> (Optional) (Example: 10)
+      entity-types:
       - '<Entity Type>'
       - ...
-      fish-types: (Only if FISHING)
+      drop-limit: <Drop Limit> (Optional) (Example: 1)
+      drops:
+        '1':
+          item:
+            link: '<FILE NAME>:<YAML PATH>' (Optional)
+            type: '<Material>'
+            amount: <Amount> (Optional)
+            durability: <Durability> (Optional)
+            unbreakable: <True/False> (Optional)
+            flags: (Optional)
+            - '<Item Flag>'
+            - ...
+            skull-texture: <Encoded Skin Texture> (Optional)
+            enchantments: (Optional)
+            - '<Name>:<Level>'
+            - ...
+            potion-effects: (Optional)
+            - '<Name>:<Duration>:<Amplifier>'
+            - ...
+            display-name: '<Display Name>' (Optional)
+            lore: (Optional)
+            - '<Lore Line>'
+            - ...
+          min-amount: <Minimum Amount> (Optional) (Default: 1)
+          max-amount: <Maximum Amount> (Optional) (Default: 1)
+          drop-chance: <Drop Chance> (Optional) (Default: 100.0)
+    '3':
+      type: 'FISHING'
+      permission: <Permission>
+      override-drops: <True/False> (Optional) (Default: False)
+      override-exp: <True/False> (Optional) (Default: False)
+      experience: <Amount> (Optional) (Example: 10)
+      fish-types:
       - '<Fish Material>'
       - ...
       drop-limit: <Drop Limit> (Optional) (Example: 1)
