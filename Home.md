@@ -178,6 +178,7 @@ item:
   lore: (Optional)
   - '<Lore Line>'
   - ...
+remove-on-consume: <True/False> (Optional) (Default: True)
 consume-conditions: (Optional)
   sneak-required: <True/False> (Optional) (Default: False)
   disabled-world-list: (Optional)
