@@ -451,6 +451,7 @@ growing: (Optional)
       order-id: <Order Id> (Example: 0)
       grown: <True/False> (Optional) (Default: False)
       grow-delay: <Delay> (Optional) (Default: 0) (In Seconds)
+      required-block-count: <Block Count> (Optional) (Default: 0 (Disabled))
       blocks:
         '1':
           block-data:
