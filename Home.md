@@ -462,7 +462,7 @@ growing: (Optional)
           skull-texture: '<Encoded Skin Texture>' (Optional)
           random-rotation: <True/False> (Optional) (Default: False)
           apply-physics: <True/False> (Optional) (Default: False)
-          ignore-space <True/False> (Optional) (Default: False)
+          ignore-space: <True/False> (Optional) (Default: False)
           offset:
             x: <Offset>
             y: <Offset>
