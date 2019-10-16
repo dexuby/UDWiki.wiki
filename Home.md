@@ -455,6 +455,7 @@ growing: (Optional)
   auto-replant: (Optional)
     enabled: <True/False> (Optional) (Default: False)
     requires-seed: <True/False> (Optional) (Default: False)
+    replant-stage: <Order Id> (Optional) (Default: 0)
   random-grow-chance: <Grow Chance> (Optional)
   stages:
     '1':
