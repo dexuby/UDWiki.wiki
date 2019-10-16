@@ -263,24 +263,30 @@ consume-actions: (Optional)
     pitch: <Pitch> (Optional) (Default: 1.0)
 multipliers: (Optional)
   '1':
+    type: 'DAMAGE'
+    multiplier: <Multiplier> (Example 1.5)
+  '2':
     type: 'HAND_DAMAGE'
     multiplier: <Multiplier> (Example: 1.5)
-  '2':
+  '3':
     type: 'WEAPON_DAMAGE'
     multiplier: <Multiplier> (Example: 1.5)
-  '3':
-    type: 'INCOMING_DAMAGE'
-    multiplier: <Multiplier> (Example: 1.5)
   '4':
-    type: 'LIFE_STEAL'
+    type: 'PROJECTILE_DAMAGE'
     multiplier: <Multiplier> (Example: 1.5)
   '5':
-    type: 'JOBS_MONEY_EARNING'
+    type: 'INCOMING_DAMAGE'
     multiplier: <Multiplier> (Example: 1.5)
   '6':
-    type: 'JOBS_EXP_EARNING'
+    type: 'LIFE_STEAL'
     multiplier: <Multiplier> (Example: 1.5)
   '7':
+    type: 'JOBS_MONEY_EARNING'
+    multiplier: <Multiplier> (Example: 1.5)
+  '8':
+    type: 'JOBS_EXP_EARNING'
+    multiplier: <Multiplier> (Example: 1.5)
+  '9':
     type: 'MCMMO_EXP_EARNING'
     multiplier: <Multiplier> (Example: 1.5)
 crafting-recipes: (Optional)
