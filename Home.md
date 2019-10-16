@@ -266,27 +266,30 @@ multipliers: (Optional)
     type: 'DAMAGE'
     multiplier: <Multiplier> (Example 1.5)
   '2':
+    type: 'PVP_DAMAGE'
+    multiplier: <Multiplier> (Example 1.5)
+  '3':
     type: 'HAND_DAMAGE'
     multiplier: <Multiplier> (Example: 1.5)
-  '3':
+  '4':
     type: 'WEAPON_DAMAGE'
     multiplier: <Multiplier> (Example: 1.5)
-  '4':
+  '5':
     type: 'PROJECTILE_DAMAGE'
     multiplier: <Multiplier> (Example: 1.5)
-  '5':
+  '6':
     type: 'INCOMING_DAMAGE'
     multiplier: <Multiplier> (Example: 1.5)
-  '6':
+  '7':
     type: 'LIFE_STEAL'
     multiplier: <Multiplier> (Example: 1.5)
-  '7':
+  '8':
     type: 'JOBS_MONEY_EARNING'
     multiplier: <Multiplier> (Example: 1.5)
-  '8':
+  '9':
     type: 'JOBS_EXP_EARNING'
     multiplier: <Multiplier> (Example: 1.5)
-  '9':
+  '10':
     type: 'MCMMO_EXP_EARNING'
     multiplier: <Multiplier> (Example: 1.5)
 crafting-recipes: (Optional)
