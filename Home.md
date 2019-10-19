@@ -224,6 +224,7 @@ consume-actions: (Optional)
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
     command: '<Command>'
+    sender-type: '<CONSOLE/PLAYER>' (Optional)
   '3':
     type: 'FEED'
     delay: <Delay> (Optional) (In Ticks)
