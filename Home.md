@@ -178,7 +178,7 @@ item:
   lore: (Optional)
   - '<Lore Line>'
   - ...
-consume-option: <RIGHT_CLICK/CONSUME) (Optional) (Default: RIGHT_CLICK)
+consume-option: '<RIGHT_CLICK/CONSUME>' (Optional) (Default: RIGHT_CLICK)
 remove-on-consume: <True/False> (Optional) (Default: True)
 consume-conditions: (Optional)
   sneak-required: <True/False> (Optional) (Default: False)
