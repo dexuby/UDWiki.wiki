@@ -47,6 +47,7 @@ vanilla: (Optional)
             potion-effects: (Optional)
             - '<Name>:<Duration>:<Amplifier>'
             - ...
+            custom-model-data: <Data> (Optional)
             display-name: '<Display Name>' (Optional)
             lore: (Optional)
             - '<Lore Line>'
@@ -82,6 +83,7 @@ vanilla: (Optional)
             potion-effects: (Optional)
             - '<Name>:<Duration>:<Amplifier>'
             - ...
+            custom-model-data: <Data> (Optional)
             display-name: '<Display Name>' (Optional)
             lore: (Optional)
             - '<Lore Line>'
@@ -117,6 +119,7 @@ vanilla: (Optional)
             potion-effects: (Optional)
             - '<Name>:<Duration>:<Amplifier>'
             - ...
+            custom-model-data: <Data> (Optional)
             display-name: '<Display Name>' (Optional)
             lore: (Optional)
             - '<Lore Line>'
@@ -142,6 +145,7 @@ fertilizers: (Optional)
       potion-effects: (Optional)
       - '<Name>:<Duration>:<Amplifier>'
       - ...
+      custom-model-data: <Data> (Optional)
       display-name: '<Display Name>' (Optional)
       lore: (Optional)
       - '<Lore Line>'
@@ -174,6 +178,7 @@ item:
   potion-effects: (Optional)
   - '<Name>:<Duration>:<Amplifier>'
   - ...
+  custom-model-data: <Data> (Optional)
   display-name: '<Display Name>' (Optional)
   lore: (Optional)
   - '<Lore Line>'
@@ -206,6 +211,7 @@ consume-conditions: (Optional)
         potion-effects: (Optional)
         - '<Name>:<Duration>:<Amplifier>'
         - ...
+        custom-model-data: <Data> (Optional)
         display-name: '<Display Name>' (Optional)
         lore: (Optional)
         - '<Lore Line>'
@@ -317,6 +323,7 @@ crafting-recipes: (Optional)
         potion-effects: (Optional)
         - '<Name>:<Duration>:<Amplifier>'
         - ...
+        custom-model-data: <Data> (Optional)
         display-name: '<Display Name>' (Optional)
         lore: (Optional)
         - '<Lore Line>'
@@ -337,6 +344,7 @@ crafting-recipes: (Optional)
       potion-effects: (Optional)
       - '<Name>:<Duration>:<Amplifier>'
       - ...
+      custom-model-data: <Data> (Optional)
       display-name: '<Display Name>' (Optional)
       lore: (Optional)
       - '<Lore Line>'
@@ -360,6 +368,7 @@ crafting-recipes: (Optional)
         potion-effects: (Optional)
         - '<Name>:<Duration>:<Amplifier>'
         - ...
+        custom-model-data: <Data> (Optional)
         display-name: '<Display Name>' (Optional)
         lore: (Optional)
         - '<Lore Line>'
@@ -380,6 +389,7 @@ crafting-recipes: (Optional)
       potion-effects: (Optional)
       - '<Name>:<Duration>:<Amplifier>'
       - ...
+      custom-model-data: <Data> (Optional)
       display-name: '<Display Name>' (Optional)
       lore: (Optional)
       - '<Lore Line>'
@@ -402,6 +412,7 @@ furnace-recipes: (Optional)
       potion-effects: (Optional)
       - '<Name>:<Duration>:<Amplifier>'
       - ...
+      custom-model-data: <Data> (Optional)
       display-name: '<Display Name>' (Optional)
       lore: (Optional)
       - '<Lore Line>'
@@ -422,6 +433,7 @@ furnace-recipes: (Optional)
       potion-effects: (Optional)
       - '<Name>:<Duration>:<Amplifier>'
       - ...
+      custom-model-data: <Data> (Optional)
       display-name: '<Display Name>' (Optional)
       lore: (Optional)
       - '<Lore Line>'
@@ -446,6 +458,7 @@ related-goods: (Optional)
       potion-effects: (Optional)
       - '<Name>:<Duration>:<Amplifier>'
       - ...
+      custom-model-data: <Data> (Optional)
       display-name: '<Display Name>' (Optional)
       lore: (Optional)
       - '<Lore Line>'
@@ -498,6 +511,7 @@ growing: (Optional)
             potion-effects: (Optional)
             - '<Name>:<Duration>:<Amplifier>'
             - ...
+            custom-model-data: <Data> (Optional)
             display-name: '<Display Name>' (Optional)
             lore: (Optional)
             - '<Lore Line>'
@@ -552,6 +566,7 @@ growing: (Optional)
     potion-effects: (Optional)
     - '<Name>:<Duration>:<Amplifier>'
     - ...
+    custom-model-data: <Data> (Optional)
     display-name: '<Display Name>' (Optional)
     lore: (Optional)
     - '<Lore Line>'
