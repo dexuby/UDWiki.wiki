@@ -219,7 +219,7 @@ consume-conditions: (Optional)
       damage-on-consume: <True/False> (Optional) (Default: False)
       remove-on-consume: <True/False> (Optional) (Default: False)
 reset-on-consume: <True/False> (Optional) (Default: False)
-chat-slur-type: <NONE/SMILEYS/STUTTER> (Optional) (Default: NONE)
+chat-slur-type: '<NONE/SMILEYS/STUTTER>' (Optional) (Default: NONE)
 consume-actions: (Optional)
   '1':
     type: 'CHAT_MESSAGE'
