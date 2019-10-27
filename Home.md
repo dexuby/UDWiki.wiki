@@ -8,7 +8,7 @@ block-shutdown-save: <True/False> (Optional) (Default: False)
 player-plant-limit: <Amount> (Optional) (Default: 0 (Disabled))
 npc-dealers: (Optional)
   '<NPC ID>':
-    type: <SELL/BUY>
+    type: '<SELL/BUY>'
 vanilla: (Optional)
   auto-replant:
     enabled: <True/False> (Optional) (Default: False)
