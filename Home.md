@@ -221,6 +221,7 @@ consume-conditions: (Optional)
 reset-on-consume: <True/False> (Optional) (Default: False)
 chat-slur-type: '<NONE/SMILEYS/STUTTER>' (Optional) (Default: NONE)
 remove-on-disconnect: <True/False> (Optional) (Default: True)
+remove-on-death: <True/False> (Optional) (Default: True)
 pause-while-offline: <True/False> (Optional) (Default: False)
 consume-actions: (Optional)
   '1':
