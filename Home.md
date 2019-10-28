@@ -253,6 +253,7 @@ consume-actions: (Optional)
     offset-y: <Offset> (Optional) (Default: 0.0)
     offset-z: <Offset> (Optional) (Default: 0.0)
     extra: <Value> (Optional) (Default: 0.0)
+    client-sided: <True/False> (Optional) (Default: True)
   '6':
     type: 'POTION_EFFECT'
     delay: <Delay> (Optional) (In Ticks)
@@ -269,6 +270,7 @@ consume-actions: (Optional)
     sound: '<Name>'
     volume: <Volume> (Optional) (Default: 1.0)
     pitch: <Pitch> (Optional) (Default: 1.0)
+    client-sided: <True/False> (Optional) (Default: True)
 multipliers: (Optional)
   '1':
     type: 'DAMAGE'
