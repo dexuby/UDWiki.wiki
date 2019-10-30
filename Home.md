@@ -152,7 +152,7 @@ fertilizers: (Optional)
       - ...
   grow-amount: <Bonus Grow Time> (In Seconds)
   drug-ids:
-  - '<Drug Id>'
+  - '<Drug Id>:<Stage Order Id>' (:<Stage Order Id> Optional)
   - ...
 ```
 ### Quick Start: File Configuration
@@ -482,6 +482,7 @@ growing: (Optional)
       order-id: <Order Id> (Example: 0)
       grown: <True/False> (Optional) (Default: False)
       grow-delay: <Delay> (Optional) (Default: 0) (In Seconds)
+      fertilizer-required: <True/False> (Optional) (Default: False)
       required-block-count: <Block Count> (Optional) (Default: 0 (Disabled))
       blocks:
         '1':
