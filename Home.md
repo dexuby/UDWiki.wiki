@@ -447,6 +447,73 @@ furnace-recipes: (Optional)
       - ...
     experience: <Experience Amount> (Optional) (Default: 0.0)
     cooking-time: <Duration> (Optional) (Default: 200) (In Ticks)
+brewing-recipes: (Optional)
+  '1':
+    input:
+      link: '<FILE NAME>:<YAML PATH>' (Optional)
+      type: '<Material>'
+      amount: <Amount> (Optional)
+      durability: <Durability> (Optional)
+      unbreakable: <True/False> (Optional)
+      flags: (Optional)
+      - '<Item Flag>'
+      - ...
+      skull-texture: <Encoded Skin Texture> (Optional)
+      enchantments: (Optional)
+      - '<Name>:<Level>'
+      - ...
+      potion-effects: (Optional)
+      - '<Name>:<Duration>:<Amplifier>'
+      - ...
+      custom-model-data: <Data> (Optional)
+      display-name: '<Display Name>' (Optional)
+      lore: (Optional)
+      - '<Lore Line>'
+      - ...
+    fuel: (Optional)
+      link: '<FILE NAME>:<YAML PATH>' (Optional)
+      type: '<Material>'
+      amount: <Amount> (Optional)
+      durability: <Durability> (Optional)
+      unbreakable: <True/False> (Optional)
+      flags: (Optional)
+      - '<Item Flag>'
+      - ...
+      skull-texture: <Encoded Skin Texture> (Optional)
+      enchantments: (Optional)
+      - '<Name>:<Level>'
+      - ...
+      potion-effects: (Optional)
+      - '<Name>:<Duration>:<Amplifier>'
+      - ...
+      custom-model-data: <Data> (Optional)
+      display-name: '<Display Name>' (Optional)
+      lore: (Optional)
+      - '<Lore Line>'
+      - ...
+    speed: <Speed> (Optional) (Default: 1)
+    results:
+      '1':
+        link: '<FILE NAME>:<YAML PATH>' (Optional)
+        type: '<Material>'
+        amount: <Amount> (Optional)
+        durability: <Durability> (Optional)
+        unbreakable: <True/False> (Optional)
+        flags: (Optional)
+        - '<Item Flag>'
+        - ...
+        skull-texture: <Encoded Skin Texture> (Optional)
+        enchantments: (Optional)
+        - '<Name>:<Level>'
+        - ...
+        potion-effects: (Optional)
+        - '<Name>:<Duration>:<Amplifier>'
+        - ...
+        custom-model-data: <Data> (Optional)
+        display-name: '<Display Name>' (Optional)
+        lore: (Optional)
+        - '<Lore Line>'
+        - ...
 related-goods: (Optional)
   '<Related Good Id>':
     item:
