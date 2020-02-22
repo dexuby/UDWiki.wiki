@@ -7,7 +7,6 @@ Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
 block-shutdown-save: <True/False> (Optional) (Default: False)
 player-plant-limit: <Amount> (Optional) (Default: 0 (Disabled))
 plant-processor-type: '<DEFAULT/SYNC>' (Optional) (Default: DEFAULT)
-<a href="https://google.com" title="test">test</a>
 npc-dealers: (Optional)
   '<NPC ID>':
     type: '<SELL/BUY>'
