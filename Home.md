@@ -275,6 +275,12 @@ consume-actions: (Optional)
     volume: <Volume> (Optional) (Default: 1.0)
     pitch: <Pitch> (Optional) (Default: 1.0)
     client-sided: <True/False> (Optional) (Default: True)
+  '8':
+    type: 'VISUAL_EFFECT'
+    delay: <Delay> (Optional) (In Ticks)
+    chance: <Trigger Chance> (Optional) (Default: 100.0)
+    effect: '<CREEPER_VISION/SPIDER_VISION/ENDERMAN_VISION>' (Optional) (Default: ENDERMAN_VISION)
+    duration: <Duration> (Optional) (Default: 200) (In Ticks)
 multipliers: (Optional)
   '1':
     type: 'DAMAGE'
