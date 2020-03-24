@@ -221,6 +221,7 @@ consume-conditions: (Optional)
       remove-on-consume: <True/False> (Optional) (Default: False)
 reset-on-consume: <True/False> (Optional) (Default: False)
 chat-slur-type: '<NONE/SMILEYS/STUTTER>' (Optional) (Default: NONE)
+global-sound-pitch-modifier: <Modifier> (Optional) (Example: -0.6)
 remove-on-disconnect: <True/False> (Optional) (Default: True)
 remove-on-death: <True/False> (Optional) (Default: True)
 pause-while-offline: <True/False> (Optional) (Default: False)
@@ -568,11 +569,12 @@ growing: (Optional)
           skull-texture: '<Encoded Skin Texture>' (Optional)
           random-rotation: <True/False> (Optional) (Default: False)
           apply-physics: <True/False> (Optional) (Default: False)
+          auto-connect: <True/False> (Optional) (Default: False)
           ignore-space: <True/False> (Optional) (Default: False)
-          offset:
-            x: <Offset>
-            y: <Offset>
-            z: <Offset>
+          offset: (Optional)
+            x: <Offset> (Optional)
+            y: <Offset> (Optional)
+            z: <Offset> (Optional)
       drop-limit: <Drop Limit> (Optional) (Example: 1)
       drops:
         '1':
@@ -600,6 +602,7 @@ growing: (Optional)
           min-amount: <Minimum Amount> (Optional) (Default: 1)
           max-amount: <Maximum Amount> (Optional) (Default: 1)
           drop-chance: <Drop Chance> (Optional) (Default: 100.0)
+  remove-if-flying: <True/False> (Optional) (Default: False) (Only affects solid base blocks)
   water-required: <True/False> (Optional) (Default: False)
   lava-required: <True/False> (Optional) (Default: False)
   biome-whitelist: (Optional)
@@ -616,9 +619,9 @@ growing: (Optional)
       - '<Block Data Segment>'
       - ...
       offset: (Optional)
-        x: <Offset>
-        y: <Offset>
-        z: <Offset>
+        x: <Offset> (Optional)
+        y: <Offset> (Optional)
+        z: <Offset> (Optional)
       required: <True/False> (Optional) (Default: False) (So you can have multiple options but also fixed ones that are needed always)
   grow-block-whitelist: (Optional)
     '1':
@@ -627,9 +630,9 @@ growing: (Optional)
       - '<Block Data Segment>'
       - ...
       offset: (Optional)
-        x: <Offset>
-        y: <Offset>
-        z: <Offset>
+        x: <Offset> (Optional)
+        y: <Offset> (Optional)
+        z: <Offset> (Optional)
       required: <True/False> (Optional) (Default: False) (So you can have multiple options but also fixed ones that are needed always)
   seed-item:
     link: '<FILE NAME>:<YAML PATH>' (Optional)
