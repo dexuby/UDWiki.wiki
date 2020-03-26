@@ -221,6 +221,7 @@ consume-conditions: (Optional)
       remove-on-consume: <True/False> (Optional) (Default: False)
 reset-on-consume: <True/False> (Optional) (Default: False)
 chat-slur-type: '<NONE/SMILEYS/STUTTER>' (Optional) (Default: NONE)
+global-sound-volume-modifier: <Modifier> (Optional) (Example: 0.6)
 global-sound-pitch-modifier: <Modifier> (Optional) (Example: -0.6)
 remove-on-disconnect: <True/False> (Optional) (Default: True)
 remove-on-death: <True/False> (Optional) (Default: True)
@@ -269,6 +270,13 @@ consume-actions: (Optional)
     ambient: <True/False> (Optional) (Default: False)
     particles: <True/False> (Optional) (Default: False)
   '7':
+    type: 'SCRIPT'
+    delay: <Delay> (Optional) (In Ticks)
+    chance: <Trigger Chance> (Optional) (Default: 100.0)
+    code:
+    - '<Code Line>'
+    - ...
+  '8':
     type: 'SOUND_EFFECT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
@@ -276,7 +284,7 @@ consume-actions: (Optional)
     volume: <Volume> (Optional) (Default: 1.0)
     pitch: <Pitch> (Optional) (Default: 1.0)
     client-sided: <True/False> (Optional) (Default: True)
-  '8':
+  '9':
     type: 'VISUAL_EFFECT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
