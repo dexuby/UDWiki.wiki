@@ -565,6 +565,7 @@ growing: (Optional)
       order-id: <Order Id> (Example: 0)
       grown: <True/False> (Optional) (Default: False)
       grow-delay: <Delay> (Optional) (Default: 0) (In Seconds)
+      mcmmo-bonus-xp: <Amount> (Optional) (Default: 0.0 (Disabled))
       fertilizer-required: <True/False> (Optional) (Default: False)
       required-block-count: <Block Count> (Optional) (Default: 0 (Disabled))
       blocks:
