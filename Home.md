@@ -186,6 +186,27 @@ item:
   - ...
 consume-option: '<RIGHT_CLICK/CONSUME>' (Optional) (Default: RIGHT_CLICK)
 remove-on-consume: <True/False> (Optional) (Default: True)
+consume-change-item: (Optional)
+  link: '<FILE NAME>:<YAML PATH>' (Optional)
+  type: '<Material>'
+  amount: <Amount> (Optional)
+  durability: <Durability> (Optional)
+  unbreakable: <True/False> (Optional)
+  flags: (Optional)
+  - '<Item Flag>'
+  - ...
+  skull-texture: <Encoded Skin Texture> (Optional)
+  enchantments: (Optional)
+  - '<Name>:<Level>'
+  - ...
+  potion-effects: (Optional)
+  - '<Name>:<Duration>:<Amplifier>'
+  - ...
+  custom-model-data: <Data> (Optional)
+  display-name: '<Display Name>' (Optional)
+  lore: (Optional)
+  - '<Lore Line>'
+  - ...
 consume-conditions: (Optional)
   sneak-required: <True/False> (Optional) (Default: False)
   disabled-world-list: (Optional)
