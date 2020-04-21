@@ -209,6 +209,8 @@ consume-change-item: (Optional)
   - ...
 consume-conditions: (Optional)
   sneak-required: <True/False> (Optional) (Default: False)
+  max-current-health: <Amount> (Optional)
+  max-current-food-level: <Amount> (Optional)
   disabled-world-list: (Optional)
   - '<World Name>'
   - ...
@@ -252,17 +254,23 @@ consume-actions: (Optional)
     type: 'CHAT_MESSAGE'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
+    repetitions: <Amount> (Optional) (Default: 0 (Disabled))
+    repetition-tick-delay: <Delay> (Optional) (Default: 1)
     chat-message: '<Message>'
   '2':
     type: 'COMMAND'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
+    repetitions: <Amount> (Optional) (Default: 0 (Disabled))
+    repetition-tick-delay: <Delay> (Optional) (Default: 1)
     command: '<Command>'
     sender-type: '<CONSOLE/PLAYER>' (Optional) (Default: CONSOLE)
   '3':
     type: 'FEED'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
+    repetitions: <Amount> (Optional) (Default: 0 (Disabled))
+    repetition-tick-delay: <Delay> (Optional) (Default: 1)
     amount: <Amount> (Optional) (Default: 1)
   '4':
     type: 'HEAL'
@@ -273,6 +281,8 @@ consume-actions: (Optional)
     type: 'PARTICLE_EFFECT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
+    repetitions: <Amount> (Optional) (Default: 0 (Disabled))
+    repetition-tick-delay: <Delay> (Optional) (Default: 1)
     particle: '<Name>'
     count: <Particle Count> (Optional) (Default: 1)
     direction-multiplier: <Multiplier> (Optional) (Default: 1.0)
@@ -285,6 +295,8 @@ consume-actions: (Optional)
     type: 'POTION_EFFECT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
+    repetitions: <Amount> (Optional) (Default: 0 (Disabled))
+    repetition-tick-delay: <Delay> (Optional) (Default: 1)
     potion: '<Name>'
     duration: <Duration> (Optional) (Default: 20) (In Ticks)
     amplifier: <Amplifier> (Optional) (Default: 0)
@@ -294,6 +306,8 @@ consume-actions: (Optional)
     type: 'SCRIPT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
+    repetitions: <Amount> (Optional) (Default: 0 (Disabled))
+    repetition-tick-delay: <Delay> (Optional) (Default: 1)
     code:
     - '<Code Line>'
     - ...
@@ -301,6 +315,8 @@ consume-actions: (Optional)
     type: 'SOUND_EFFECT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
+    repetitions: <Amount> (Optional) (Default: 0 (Disabled))
+    repetition-tick-delay: <Delay> (Optional) (Default: 1)
     sound: '<Name>'
     volume: <Volume> (Optional) (Default: 1.0)
     pitch: <Pitch> (Optional) (Default: 1.0)
@@ -309,6 +325,8 @@ consume-actions: (Optional)
     type: 'VISUAL_EFFECT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
+    repetitions: <Amount> (Optional) (Default: 0 (Disabled))
+    repetition-tick-delay: <Delay> (Optional) (Default: 1)
     effect: '<CREEPER_VISION/SPIDER_VISION/ENDERMAN_VISION>' (Optional) (Default: ENDERMAN_VISION)
     duration: <Duration> (Optional) (Default: 200) (In Ticks)
 multipliers: (Optional)
@@ -341,6 +359,12 @@ multipliers: (Optional)
     multiplier: <Multiplier> (Example: 1.5)
   '10':
     type: 'MCMMO_EXP_EARNING'
+    multiplier: <Multiplier> (Example: 1.5)
+  '11':
+    type: 'POSITIVE_POTION_EFFECT_DURATION'
+    multiplier: <Multiplier> (Example: 1.5)
+  '12':
+    type: 'NEGATIVE_POTION_EFFECT_DURATION'
     multiplier: <Multiplier> (Example: 1.5)
 crafting-recipes: (Optional)
   '1':
