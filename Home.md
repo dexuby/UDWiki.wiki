@@ -56,6 +56,7 @@ vanilla: (Optional)
           min-amount: <Minimum Amount> (Optional) (Default: 1)
           max-amount: <Maximum Amount> (Optional) (Default: 1)
           drop-chance: <Drop Chance> (Optional) (Default: 100.0)
+          break-success-chain: <True/False> (Optional) (Default: False)
     '2':
       type: 'MOB'
       permission: <Permission>
@@ -92,6 +93,7 @@ vanilla: (Optional)
           min-amount: <Minimum Amount> (Optional) (Default: 1)
           max-amount: <Maximum Amount> (Optional) (Default: 1)
           drop-chance: <Drop Chance> (Optional) (Default: 100.0)
+          break-success-chain: <True/False> (Optional) (Default: False)
     '3':
       type: 'FISHING'
       permission: <Permission>
@@ -128,6 +130,7 @@ vanilla: (Optional)
           min-amount: <Minimum Amount> (Optional) (Default: 1)
           max-amount: <Maximum Amount> (Optional) (Default: 1)
           drop-chance: <Drop Chance> (Optional) (Default: 100.0)
+          break-success-chain: <True/False> (Optional) (Default: False)
 fertilizers: (Optional)
   '<Fertilizer Id>':
     item:
@@ -661,6 +664,7 @@ growing: (Optional)
           min-amount: <Minimum Amount> (Optional) (Default: 1)
           max-amount: <Maximum Amount> (Optional) (Default: 1)
           drop-chance: <Drop Chance> (Optional) (Default: 100.0)
+          break-success-chain: <True/False> (Optional) (Default: False)
   remove-if-flying: <True/False> (Optional) (Default: False) (Only affects solid base blocks)
   water-required: <True/False> (Optional) (Default: False)
   lava-required: <True/False> (Optional) (Default: False)
