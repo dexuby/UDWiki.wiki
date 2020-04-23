@@ -189,6 +189,7 @@ item:
   - ...
 consume-option: '<RIGHT_CLICK/CONSUME>' (Optional) (Default: RIGHT_CLICK)
 remove-on-consume: <True/False> (Optional) (Default: True)
+exchange-item-limit: <Limit> (Optional)
 consume-exchange-items:
   '1':
     item:
@@ -297,6 +298,9 @@ consume-actions: (Optional)
     offset-x: <Offset> (Optional) (Default: 0.0)
     offset-y: <Offset> (Optional) (Default: 0.0)
     offset-z: <Offset> (Optional) (Default: 0.0)
+    random-offset-x: <Offset> (Optional) (Default: 0.0)
+    random-offset-y: <Offset> (Optional) (Default: 0.0)
+    random-offset-z: <Offset> (Optional) (Default: 0.0)
     extra: <Value> (Optional) (Default: 0.0)
     client-sided: <True/False> (Optional) (Default: True)
   '6':
@@ -637,7 +641,7 @@ growing: (Optional)
             x: <Offset> (Optional)
             y: <Offset> (Optional)
             z: <Offset> (Optional)
-      drop-limit: <Drop Limit> (Optional) (Example: 1)
+      drop-limit: <Drop Limit> (Optional)
       drops:
         '1':
           item:
