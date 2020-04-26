@@ -339,7 +339,7 @@ consume-actions: (Optional)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
     repetitions: <Amount> (Optional) (Default: 0 (Disabled))
     repetition-tick-delay: <Delay> (Optional) (Default: 1)
-    effect: '<CREEPER_VISION/SPIDER_VISION/ENDERMAN_VISION>' (Optional) (Default: ENDERMAN_VISION)
+    effect: '<CREEPER_VISION/SPIDER_VISION/ENDERMAN_VISION/RED_BORDER>' (Optional) (Default: ENDERMAN_VISION)
     duration: <Duration> (Optional) (Default: 200) (In Ticks)
 multipliers: (Optional)
   '1':
