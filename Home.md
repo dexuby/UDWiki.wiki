@@ -216,6 +216,7 @@ consume-exchange-items:
     chance: <Chance> (Optional) (Default: 100.0)
     force-drop: <True/False> (Optional) (Default: False)
     break-success-chain: <True/False> (Optional) (Default: False)
+    preferred-slot: <Slot> (Optional) (Default: -1 (Disabled))
 consume-conditions: (Optional)
   sneak-required: <True/False> (Optional) (Default: False)
   max-current-health: <Amount> (Optional)
@@ -282,11 +283,19 @@ consume-actions: (Optional)
     repetition-tick-delay: <Delay> (Optional) (Default: 1)
     amount: <Amount> (Optional) (Default: 1)
   '4':
+    type: 'GAME_STATE'
+    delay: <Delay> (Optional) (In Ticks)
+    chance: <Trigger Chance> (Optional) (Default: 100.0)
+    repetitions: <Amount> (Optional) (Default: 0 (Disabled))
+    repetition-tick-delay: <Delay> (Optional) (Default: 1)
+    reason: <Number> (Optional) (Default: 0)
+    value: <Value> (Optional) (Default: 0.0)
+  '5':
     type: 'HEAL'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
     amount: <Amount> (Optional) (Default: 1.0)
-  '5':
+  '6':
     type: 'PARTICLE_EFFECT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
@@ -303,7 +312,7 @@ consume-actions: (Optional)
     random-offset-z: <Offset> (Optional) (Default: 0.0)
     extra: <Value> (Optional) (Default: 0.0)
     client-sided: <True/False> (Optional) (Default: True)
-  '6':
+  '7':
     type: 'POTION_EFFECT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
@@ -314,7 +323,7 @@ consume-actions: (Optional)
     amplifier: <Amplifier> (Optional) (Default: 0)
     ambient: <True/False> (Optional) (Default: False)
     particles: <True/False> (Optional) (Default: False)
-  '7':
+  '8':
     type: 'SCRIPT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
@@ -323,7 +332,7 @@ consume-actions: (Optional)
     code:
     - '<Code Line>'
     - ...
-  '8':
+  '9':
     type: 'SOUND_EFFECT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
@@ -333,7 +342,17 @@ consume-actions: (Optional)
     volume: <Volume> (Optional) (Default: 1.0)
     pitch: <Pitch> (Optional) (Default: 1.0)
     client-sided: <True/False> (Optional) (Default: True)
-  '9':
+  '10':
+    type: 'TIME'
+    delay: <Delay> (Optional) (In Ticks)
+    chance: <Trigger Chance> (Optional) (Default: 100.0)
+    repetitions: <Amount> (Optional) (Default: 0 (Disabled))
+    repetition-tick-delay: <Delay> (Optional) (Default: 1)
+    duration: <Duration> (Optional) (Default: 200) (In Ticks)
+    time: <Time> (Optional) (Default: 0)
+    relative: <True/False> (Optional) (Default: False)
+    client-sided: <True/False> (Optional) (Default: True)
+  '11':
     type: 'VISUAL_EFFECT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
@@ -341,6 +360,15 @@ consume-actions: (Optional)
     repetition-tick-delay: <Delay> (Optional) (Default: 1)
     effect: '<CREEPER_VISION/SPIDER_VISION/ENDERMAN_VISION/RED_BORDER>' (Optional) (Default: ENDERMAN_VISION)
     duration: <Duration> (Optional) (Default: 200) (In Ticks)
+  '12':
+    type: 'WEATHER'
+    delay: <Delay> (Optional) (In Ticks)
+    chance: <Trigger Chance> (Optional) (Default: 100.0)
+    repetitions: <Amount> (Optional) (Default: 0 (Disabled))
+    repetition-tick-delay: <Delay> (Optional) (Default: 1)
+    duration: <Duration> (Optional) (Default: 200) (In Ticks)
+    weather: '<DOWNFALL/CLEAR>' (Optional) (Default: CLEAR)
+    client-sided: <True/False> (Optional) (Default: True)
 multipliers: (Optional)
   '1':
     type: 'DAMAGE'
