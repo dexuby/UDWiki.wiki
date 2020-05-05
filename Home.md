@@ -645,6 +645,7 @@ growing: (Optional)
     requires-seed: <True/False> (Optional) (Default: False)
     replant-stage: <Order Id> (Optional) (Default: 0)
   random-grow-chance: <Grow Chance> (Optional)
+  ignore-chunk-state: <True/False> (Optional) (Default: False)
   stages:
     '1':
       order-id: <Order Id> (Example: 0)
