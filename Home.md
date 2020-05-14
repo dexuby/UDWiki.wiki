@@ -48,6 +48,7 @@ vanilla: (Optional)
             potion-effects: (Optional)
             - '<Name>:<Duration>:<Amplifier>'
             - ...
+            potion-type: '<Type>' (Optional)
             potion-color: '<R>:<G>:<B>' (Optional)
             custom-model-data: <Data> (Optional)
             display-name: '<Display Name>' (Optional)
@@ -86,6 +87,7 @@ vanilla: (Optional)
             potion-effects: (Optional)
             - '<Name>:<Duration>:<Amplifier>'
             - ...
+            potion-type: '<Type>' (Optional)
             potion-color: '<R>:<G>:<B>' (Optional)
             custom-model-data: <Data> (Optional)
             display-name: '<Display Name>' (Optional)
@@ -124,6 +126,7 @@ vanilla: (Optional)
             potion-effects: (Optional)
             - '<Name>:<Duration>:<Amplifier>'
             - ...
+            potion-type: '<Type>' (Optional)
             potion-color: '<R>:<G>:<B>' (Optional)
             custom-model-data: <Data> (Optional)
             display-name: '<Display Name>' (Optional)
@@ -152,6 +155,7 @@ fertilizers: (Optional)
       potion-effects: (Optional)
       - '<Name>:<Duration>:<Amplifier>'
       - ...
+      potion-type: '<Type>' (Optional)
       potion-color: '<R>:<G>:<B>' (Optional)
       custom-model-data: <Data> (Optional)
       display-name: '<Display Name>' (Optional)
@@ -186,6 +190,7 @@ item:
   potion-effects: (Optional)
   - '<Name>:<Duration>:<Amplifier>'
   - ...
+  potion-type: '<Type>' (Optional)
   potion-color: '<R>:<G>:<B>' (Optional)
   custom-model-data: <Data> (Optional)
   display-name: '<Display Name>' (Optional)
@@ -213,6 +218,7 @@ consume-exchange-items:
       potion-effects: (Optional)
       - '<Name>:<Duration>:<Amplifier>'
       - ...
+      potion-type: '<Type>' (Optional)
       potion-color: '<R>:<G>:<B>' (Optional)
       custom-model-data: <Data> (Optional)
       display-name: '<Display Name>' (Optional)
@@ -251,6 +257,7 @@ consume-conditions: (Optional)
         potion-effects: (Optional)
         - '<Name>:<Duration>:<Amplifier>'
         - ...
+        potion-type: '<Type>' (Optional)
         potion-color: '<R>:<G>:<B>' (Optional)
         custom-model-data: <Data> (Optional)
         display-name: '<Display Name>' (Optional)
@@ -437,6 +444,7 @@ crafting-recipes: (Optional)
         potion-effects: (Optional)
         - '<Name>:<Duration>:<Amplifier>'
         - ...
+        potion-type: '<Type>' (Optional)
         potion-color: '<R>:<G>:<B>' (Optional)
         custom-model-data: <Data> (Optional)
         display-name: '<Display Name>' (Optional)
@@ -459,6 +467,7 @@ crafting-recipes: (Optional)
       potion-effects: (Optional)
       - '<Name>:<Duration>:<Amplifier>'
       - ...
+      potion-type: '<Type>' (Optional)
       potion-color: '<R>:<G>:<B>' (Optional)
       custom-model-data: <Data> (Optional)
       display-name: '<Display Name>' (Optional)
@@ -484,6 +493,7 @@ crafting-recipes: (Optional)
         potion-effects: (Optional)
         - '<Name>:<Duration>:<Amplifier>'
         - ...
+        potion-type: '<Type>' (Optional)
         potion-color: '<R>:<G>:<B>' (Optional)
         custom-model-data: <Data> (Optional)
         display-name: '<Display Name>' (Optional)
@@ -506,6 +516,7 @@ crafting-recipes: (Optional)
       potion-effects: (Optional)
       - '<Name>:<Duration>:<Amplifier>'
       - ...
+      potion-type: '<Type>' (Optional)
       potion-color: '<R>:<G>:<B>' (Optional)
       custom-model-data: <Data> (Optional)
       display-name: '<Display Name>' (Optional)
@@ -530,6 +541,7 @@ furnace-recipes: (Optional)
       potion-effects: (Optional)
       - '<Name>:<Duration>:<Amplifier>'
       - ...
+      potion-type: '<Type>' (Optional)
       potion-color: '<R>:<G>:<B>' (Optional)
       custom-model-data: <Data> (Optional)
       display-name: '<Display Name>' (Optional)
@@ -552,6 +564,7 @@ furnace-recipes: (Optional)
       potion-effects: (Optional)
       - '<Name>:<Duration>:<Amplifier>'
       - ...
+      potion-type: '<Type>' (Optional)
       potion-color: '<R>:<G>:<B>' (Optional)
       custom-model-data: <Data> (Optional)
       display-name: '<Display Name>' (Optional)
@@ -578,6 +591,7 @@ brewing-recipes: (Optional)
       potion-effects: (Optional)
       - '<Name>:<Duration>:<Amplifier>'
       - ...
+      potion-type: '<Type>' (Optional)
       potion-color: '<R>:<G>:<B>' (Optional)
       custom-model-data: <Data> (Optional)
       display-name: '<Display Name>' (Optional)
@@ -600,6 +614,7 @@ brewing-recipes: (Optional)
       potion-effects: (Optional)
       - '<Name>:<Duration>:<Amplifier>'
       - ...
+      potion-type: '<Type>' (Optional)
       potion-color: '<R>:<G>:<B>' (Optional)
       custom-model-data: <Data> (Optional)
       display-name: '<Display Name>' (Optional)
@@ -624,6 +639,7 @@ brewing-recipes: (Optional)
         potion-effects: (Optional)
         - '<Name>:<Duration>:<Amplifier>'
         - ...
+        potion-type: '<Type>' (Optional)
         potion-color: '<R>:<G>:<B>' (Optional)
         custom-model-data: <Data> (Optional)
         display-name: '<Display Name>' (Optional)
@@ -648,6 +664,7 @@ related-goods: (Optional)
       potion-effects: (Optional)
       - '<Name>:<Duration>:<Amplifier>'
       - ...
+      potion-type: '<Type>' (Optional)
       potion-color: '<R>:<G>:<B>' (Optional)
       custom-model-data: <Data> (Optional)
       display-name: '<Display Name>' (Optional)
@@ -706,6 +723,7 @@ growing: (Optional)
             potion-effects: (Optional)
             - '<Name>:<Duration>:<Amplifier>'
             - ...
+            potion-type: '<Type>' (Optional)
             potion-color: '<R>:<G>:<B>' (Optional)
             custom-model-data: <Data> (Optional)
             display-name: '<Display Name>' (Optional)
@@ -764,6 +782,7 @@ growing: (Optional)
     potion-effects: (Optional)
     - '<Name>:<Duration>:<Amplifier>'
     - ...
+    potion-type: '<Type>' (Optional)
     potion-color: '<R>:<G>:<B>' (Optional)
     custom-model-data: <Data> (Optional)
     display-name: '<Display Name>' (Optional)
