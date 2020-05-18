@@ -29,6 +29,7 @@ vanilla: (Optional)
           data: (Optional)
           - '<Block Data Segment>'
           - ...
+          ignore-data: <True/False> (Optional) (Default: False)
       drop-limit: <Drop Limit> (Optional) (Example: 1)
       drops:
         '1':
