@@ -24,6 +24,7 @@ vanilla: (Optional)
       override-drops: <True/False> (Optional) (Default: False)
       override-exp: <True/False> (Optional) (Default: False)
       experience: <Amount> (Optional) (Example: 10)
+      ignore-drug-plants: <True/False> (Optional) (Default: True)
       blocks:
         '1':
           type: '<Material>'
