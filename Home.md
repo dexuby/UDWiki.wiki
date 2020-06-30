@@ -16,6 +16,7 @@ vanilla: (Optional)
     blacklist: (Optional)
     - '<Material>'
     - ...
+    ignore-drug-plants: <True/False> (Optional) (Default: True)
   drops:
     '1':
       type: 'BLOCK'
