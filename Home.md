@@ -13,10 +13,10 @@ npc-dealers: (Optional)
 vanilla: (Optional)
   auto-replant:
     enabled: <True/False> (Optional) (Default: False)
+    ignore-drug-plants: <True/False> (Optional) (Default: True)
     blacklist: (Optional)
     - '<Material>'
     - ...
-    ignore-drug-plants: <True/False> (Optional) (Default: True)
   drops:
     '1':
       type: 'BLOCK'
