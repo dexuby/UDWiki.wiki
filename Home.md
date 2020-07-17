@@ -283,6 +283,7 @@ consume-actions: (Optional)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
     repetitions: <Amount> (Optional) (Default: 0 (Disabled))
     repetition-tick-delay: <Delay> (Optional) (Default: 1)
+    target-selector: '<Target Selector>' (Optional)
     chat-message: '<Message>'
   '2':
     type: 'COMMAND'
@@ -290,6 +291,7 @@ consume-actions: (Optional)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
     repetitions: <Amount> (Optional) (Default: 0 (Disabled))
     repetition-tick-delay: <Delay> (Optional) (Default: 1)
+    target-selector: '<Target Selector>' (Optional)
     command: '<Command>'
     sender-type: '<CONSOLE/PLAYER>' (Optional) (Default: CONSOLE)
   '3':
@@ -298,6 +300,7 @@ consume-actions: (Optional)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
     repetitions: <Amount> (Optional) (Default: 0 (Disabled))
     repetition-tick-delay: <Delay> (Optional) (Default: 1)
+    target-selector: '<Target Selector>' (Optional)
     amount: <Amount> (Optional) (Default: 1)
   '4':
     type: 'GAME_STATE'
@@ -305,12 +308,16 @@ consume-actions: (Optional)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
     repetitions: <Amount> (Optional) (Default: 0 (Disabled))
     repetition-tick-delay: <Delay> (Optional) (Default: 1)
+    target-selector: '<Target Selector>' (Optional)
     reason: <Number> (Optional) (Default: 0)
     value: <Value> (Optional) (Default: 0.0)
   '5':
     type: 'HEAL'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
+    repetitions: <Amount> (Optional) (Default: 0 (Disabled))
+    repetition-tick-delay: <Delay> (Optional) (Default: 1)
+    target-selector: '<Target Selector>' (Optional)
     amount: <Amount> (Optional) (Default: 1.0)
   '6':
     type: 'PARTICLE_EFFECT'
@@ -318,6 +325,7 @@ consume-actions: (Optional)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
     repetitions: <Amount> (Optional) (Default: 0 (Disabled))
     repetition-tick-delay: <Delay> (Optional) (Default: 1)
+    target-selector: '<Target Selector>' (Optional)
     particle: '<Name>'
     count: <Particle Count> (Optional) (Default: 1)
     direction-multiplier: <Multiplier> (Optional) (Default: 1.0)
@@ -335,54 +343,68 @@ consume-actions: (Optional)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
     repetitions: <Amount> (Optional) (Default: 0 (Disabled))
     repetition-tick-delay: <Delay> (Optional) (Default: 1)
+    target-selector: '<Target Selector>' (Optional)
     potion: '<Name>'
     duration: <Duration> (Optional) (Default: 20) (In Ticks)
     amplifier: <Amplifier> (Optional) (Default: 0)
     ambient: <True/False> (Optional) (Default: False)
     particles: <True/False> (Optional) (Default: False)
   '8':
+    type: 'SATURATION'
+    delay: <Delay> (Optional) (In Ticks)
+    chance: <Trigger Chance> (Optional) (Default: 100.0)
+    repetitions: <Amount> (Optional) (Default: 0 (Disabled))
+    repetition-tick-delay: <Delay> (Optional) (Default: 1)
+    target-selector: '<Target Selector>' (Optional)
+    amount: <Amount> (Optional) (Default: 1)
+  '9':
     type: 'SCRIPT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
     repetitions: <Amount> (Optional) (Default: 0 (Disabled))
     repetition-tick-delay: <Delay> (Optional) (Default: 1)
+    target-selector: '<Target Selector>' (Optional)
     code:
     - '<Code Line>'
     - ...
-  '9':
+  '10':
     type: 'SOUND_EFFECT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
     repetitions: <Amount> (Optional) (Default: 0 (Disabled))
     repetition-tick-delay: <Delay> (Optional) (Default: 1)
+    target-selector: '<Target Selector>' (Optional)
     sound: '<Name>'
     volume: <Volume> (Optional) (Default: 1.0)
     pitch: <Pitch> (Optional) (Default: 1.0)
     client-sided: <True/False> (Optional) (Default: True)
-  '10':
+  '11':
     type: 'TIME'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
     repetitions: <Amount> (Optional) (Default: 0 (Disabled))
     repetition-tick-delay: <Delay> (Optional) (Default: 1)
+    target-selector: '<Target Selector>' (Optional)
     duration: <Duration> (Optional) (Default: 200) (In Ticks)
     time: <Time> (Optional) (Default: 0)
     relative: <True/False> (Optional) (Default: False)
     client-sided: <True/False> (Optional) (Default: True)
-  '11':
+  '12':
     type: 'VISUAL_EFFECT'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
     repetitions: <Amount> (Optional) (Default: 0 (Disabled))
     repetition-tick-delay: <Delay> (Optional) (Default: 1)
+    target-selector: '<Target Selector>' (Optional)
     effect: '<CREEPER_VISION/SPIDER_VISION/ENDERMAN_VISION/RED_BORDER>' (Optional) (Default: ENDERMAN_VISION)
     duration: <Duration> (Optional) (Default: 200) (In Ticks)
-  '12':
+  '13':
     type: 'WEATHER'
     delay: <Delay> (Optional) (In Ticks)
     chance: <Trigger Chance> (Optional) (Default: 100.0)
     repetitions: <Amount> (Optional) (Default: 0 (Disabled))
     repetition-tick-delay: <Delay> (Optional) (Default: 1)
+    target-selector: '<Target Selector>' (Optional)
     duration: <Duration> (Optional) (Default: 200) (In Ticks)
     weather: '<DOWNFALL/CLEAR>' (Optional) (Default: CLEAR)
     client-sided: <True/False> (Optional) (Default: True)
