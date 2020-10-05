@@ -11,6 +11,7 @@ npc-dealers: (Optional)
   '<NPC ID>':
     type: '<SELL/BUY>'
 vanilla: (Optional)
+  store-player-blocks: <True/False> (Optional) (Default: False)
   auto-replant:
     enabled: <True/False> (Optional) (Default: False)
     ignore-drug-plants: <True/False> (Optional) (Default: True)
