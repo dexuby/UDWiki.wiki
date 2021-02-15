@@ -177,6 +177,7 @@ id: '<Drug Id>'
 legal: <True/False> (Optional) (Default: False)
 sell-price: <Sell Price> (Optional) (Default: 0.0)
 buy-price: <Buy Price> (Optional) (Default: 0.0)
+disable-crafting: <True/False> (Optional) (Default: False)
 effect-duration: <Duration> (Optional) (Default: 20) (In Ticks)
 item:
   link: '<FILE NAME>:<YAML PATH>' (Optional)
