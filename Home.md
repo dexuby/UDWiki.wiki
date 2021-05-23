@@ -771,6 +771,9 @@ growing: (Optional)
   remove-if-flying: <True/False> (Optional) (Default: False) (Only affects solid base blocks)
   water-required: <True/False> (Optional) (Default: False)
   lava-required: <True/False> (Optional) (Default: False)
+  world-blacklist: (Optional)
+  - '<World Name>'
+  - ...
   biome-whitelist: (Optional)
   - '<Biome Name>'
   - ...
