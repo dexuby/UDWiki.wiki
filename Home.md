@@ -3,7 +3,9 @@
 Welcome to the Ultimate Drugs wiki, please use the sidebar to navigate.
 
 Item and block types: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+
 Potion effect types: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html
+
 Particle effects: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
 
 ### Quick Start: config.yml
