@@ -13,6 +13,7 @@ Particle effects: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.h
 block-shutdown-save: <True/False> (Optional) (Default: False)
 player-plant-limit: <Amount> (Optional) (Default: 0 (Disabled))
 plant-processor-type: '<DEFAULT/SYNC>' (Optional) (Default: SYNC)
+delete-plant-on-failed-load: <True/False> (Optional) (Default: False)
 performance-mode: <True/False> (Optional) (Default: False)
 npc-dealers: (Optional)
   '<NPC ID>':
