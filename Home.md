@@ -30,6 +30,8 @@ vanilla: (Optional)
     '1':
       type: 'BLOCK'
       permission: <Permission>
+      biome-whitelist: (Optional)
+      - '<Biome>'
       override-drops: <True/False> (Optional) (Default: False)
       override-exp: <True/False> (Optional) (Default: False)
       experience: <Amount> (Optional) (Example: 10)
@@ -74,6 +76,8 @@ vanilla: (Optional)
     '2':
       type: 'MOB'
       permission: <Permission>
+      biome-whitelist: (Optional)
+      - '<Biome>'
       override-drops: <True/False> (Optional) (Default: False)
       override-exp: <True/False> (Optional) (Default: False)
       experience: <Amount> (Optional) (Example: 10)
@@ -113,6 +117,8 @@ vanilla: (Optional)
     '3':
       type: 'FISHING'
       permission: <Permission>
+      biome-whitelist: (Optional)
+      - '<Biome>'
       override-drops: <True/False> (Optional) (Default: False)
       override-exp: <True/False> (Optional) (Default: False)
       experience: <Amount> (Optional) (Example: 10)
