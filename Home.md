@@ -8,6 +8,8 @@ Potion effect types: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/
 
 Particle effects: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
 
+Biomes: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html
+
 ### Quick Start: config.yml
 ```yaml
 block-shutdown-save: <True/False> (Optional) (Default: False)
